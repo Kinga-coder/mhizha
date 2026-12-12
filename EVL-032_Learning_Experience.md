@@ -89,3 +89,12 @@ Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements.
 
 ## v0.21 — Contextual tools, workmanship and safety
 Apply TLS-01–02 and SAF-P01–05 in TOOLS_WORKMANSHIP_SAFETY.md as controlling requirements. Embed risk-proportionate safety and tool competence in lessons and practical assessments; safety-critical failures block competency acceptance. Audit and tracker mapping pending; no implementation or independent review claimed.
+
+
+## v0.22 — Physical causality and explanatory completeness
+CAU-01: Before introducing a controllable engineering variable, explain its physical meaning, units, real-world causes, how it is measured or inferred, what actions influence it and limitations. Do not assume prerequisite knowledge; provide contextual explanation.
+CAU-02: Practical experiments must preferentially expose realistic actions and conditions (e.g. connection quality, contamination, load, geometry, material) and derive engineering variables through validated models or explicitly labelled illustrative assumptions. Direct parameter sliders remain available for theoretical sensitivity studies, clearly distinguished from physical actions.
+CAU-03: Teach action → physical mechanism → parameter → equation/model → observable measurement → consequence → prevention/diagnosis. Explain confounders and uncertainty; no unsupported quantitative mapping from workmanship to resistance or torque. Use manufacturer data and independent verification where required.
+CAU-04: Assess causal reasoning, prediction, measurement and corrective decisions, not only numerical substitution. Audit all applicable lessons and first DC/PV workshops for explanatory gaps. No new acceptance counts or implementation claims.
+Example: contact resistance lesson introduces microscopic contact spots, pressure, oxidation, crimp compatibility and damage; uses hypothetical measured resistance cases to calculate I²R and voltage drop, not invented torque-to-resistance law. Temperature requires thermal model. Actual work requires appropriate isolation and supervision.
+

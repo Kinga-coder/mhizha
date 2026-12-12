@@ -10,3 +10,6 @@ Founder direction, 12 December 2026. Mandatory extension to PRA, LIT, MOB and CT
 - SAF-P05: Risk-proportionate instructional design: short contextual prompts for routine low-risk tasks, mandatory pre-task safety checks for significant hazards, dedicated deeper lessons for complex controls. Preserve accessible alternatives and mobile usability. Record safety evidence separately from theory and calculation scores.
 
 First DC workshop: tool selection, virtual lead inspection, instrument mode, connection quality, safe low-voltage fixture and independent safety gate. PV workshop: equipment-specific tools, connector compatibility, workmanship, DC and battery hazards, isolation limitations and commissioning safety in virtual scenarios. Audit all 191 drafts and map requirements into existing tracker before implementation. No new acceptance counts, reviewed procedures or software claimed.
+
+## v0.22 — Physical causality
+Apply CAU-01–04 in EVL-032: explain physical causes and measurement before parameter manipulation; distinguish illustrative scenarios from validated models. Audit and tracker mapping pending.

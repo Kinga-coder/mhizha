@@ -973,3 +973,7 @@ Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements.
 
 ## v0.21 — Contextual tools, workmanship and safety
 Apply TLS-01–02 and SAF-P01–05 in TOOLS_WORKMANSHIP_SAFETY.md as controlling requirements. Embed risk-proportionate safety and tool competence in lessons and practical assessments; safety-critical failures block competency acceptance. Audit and tracker mapping pending; no implementation or independent review claimed.
+
+
+## v0.22 — Physical causality
+Apply CAU-01–04 in EVL-032: explain physical causes and measurement before parameter manipulation; distinguish illustrative scenarios from validated models. Audit and tracker mapping pending.
