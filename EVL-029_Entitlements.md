@@ -1,0 +1,11 @@
+# EVL-029 — Entitlement and billing architecture
+Revision 0.2 | Baseline v0.10 | Draft. Owner: technical lead unassigned; reviewers security, finance, product.
+
+Versioned catalog: plan ID, price/currency/interval, capability keys, quota, effective dates. Grant: subject user or tenant, plan/version, source (pilot, subscription, scholarship, institutional seat), start/end, revocation. Seat allocation scoped to tenant and membership. Usage ledger idempotent by run ID; reserve expensive jobs atomically, reconcile actual consumption and release failed reservations. Server policy combines identity, tenant/resource permission, entitlement, exam policy and quota; deny by default. Never trust client plan flags. Pilot grants enable approved features with payments disabled.
+
+Billing account and subscription state separate from access permissions; payment provider adapters use signed verified webhooks, replay protection, idempotency and reconciliation. Support trial/active/past due/cancelled/expired with explicit grace and downgrade policies. Preserve user project export and read access according to approved retention terms; no silent deletion on downgrade. Offline grants bounded and expire; no confidential cross-tenant cache. Audit grant changes, seat allocation, refunds and quota overrides. Store no raw card details. Regional pricing, tax invoices, discounts and scholarships configurable. Test cross-tenant billing, duplicate/out-of-order events, expiry, quota races, cancellation, failed payment, export and exam access. Payment activation requires legal/finance approval. See EVL-013 and COM-001/002.
+
+
+## v0.8 coordinated baseline
+
+All 33 controlled documents are drafted; approval and implementation remain separate. EVL-033 defines original research workflows, reproducibility, custom models, uncertainty and isolated computation. Fundamental knowledge is not a research paywall. Research pricing is conditional on demonstrated capabilities and measured compute costs. See DOCUMENT_REGISTER.md and START_PLAN.md.
