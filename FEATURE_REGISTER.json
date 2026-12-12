@@ -1,0 +1,1000 @@
+{
+  "baseline": "0.11",
+  "criteria": [
+    {
+      "id": "P0-001.01",
+      "requirement": "Approve current baseline scope and legal/funding decisions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-001.02",
+      "requirement": "Approve constitution and document ownership.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-001.03",
+      "requirement": "Confirm budget, team and independent reviewers.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-002.01",
+      "requirement": "Approve dependency diagram and ADRs.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-002.02",
+      "requirement": "Define graph/port/unit schemas and versioning.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-002.03",
+      "requirement": "Approve API and solver adapter contracts.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-002.04",
+      "requirement": "Complete solver and licence spikes.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-003.01",
+      "requirement": "Approve tokens and navigation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-003.02",
+      "requirement": "Prototype first circuit and error recovery.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-003.03",
+      "requirement": "Prototype refresher, notebook and PLC.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-003.04",
+      "requirement": "Observe novice and engineer usability tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-004.01",
+      "requirement": "Bootstrap documented local environment.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-004.02",
+      "requirement": "Protect main and assign CODEOWNERS.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-004.03",
+      "requirement": "Run lint/type/unit/integration/security checks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-004.04",
+      "requirement": "Record dependency licences and SBOM.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-005.01",
+      "requirement": "Approve benchmark tolerances and model passport.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-005.02",
+      "requirement": "Complete threat model and tenant tests plan.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-005.03",
+      "requirement": "Approve performance and recovery budgets.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-005.04",
+      "requirement": "Approve release and rollback procedure.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CORE-001.01",
+      "requirement": "Typed component and port registry.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CORE-001.02",
+      "requirement": "Dimensional checks and unknown handling.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CORE-001.03",
+      "requirement": "Versioned graph and migration fixtures.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CORE-001.04",
+      "requirement": "Immutable snapshot and hash.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EDT-001.01",
+      "requirement": "Place rotate copy delete components.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EDT-001.02",
+      "requirement": "Connect explicit terminals and distinguish crossings.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EDT-001.03",
+      "requirement": "Edit parameters and undo redo.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EDT-001.04",
+      "requirement": "Show topology diagnostics without repair.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EDT-001.05",
+      "requirement": "Save reopen and keyboard operate.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-001.01",
+      "requirement": "MNA benchmark series and parallel.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-001.02",
+      "requirement": "Detect floating/conflicting circuits.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-001.03",
+      "requirement": "Record residuals and run manifest.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-001.04",
+      "requirement": "Independent physics review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-002.01",
+      "requirement": "Complex phasor RLC benchmarks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-002.02",
+      "requirement": "RMS and phase conventions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-002.03",
+      "requirement": "Reference solver comparison.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-002.04",
+      "requirement": "Independent physics review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "UI-001.01",
+      "requirement": "Synchronise schematic and physical terminal views.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "UI-001.02",
+      "requirement": "Show nameplate and ratings.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "UI-001.03",
+      "requirement": "Realism review and asset permission.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MAT-001.01",
+      "requirement": "Standalone equations and units.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MAT-001.02",
+      "requirement": "Link variables to project.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MAT-001.03",
+      "requirement": "Trace result assumptions and method.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MAT-001.04",
+      "requirement": "Save export and compare.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "INS-001.01",
+      "requirement": "Multimeter loading and range.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "INS-001.02",
+      "requirement": "Clamp and scope supported analyses.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "INS-001.03",
+      "requirement": "Wrong connection behaviour and diagnostics.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "INS-001.04",
+      "requirement": "Benchmark and realism review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-003.01",
+      "requirement": "Waveform synthesis with phase.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-003.02",
+      "requirement": "FFT and sampling tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-003.03",
+      "requirement": "THD benchmark.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "SIM-003.04",
+      "requirement": "Clearly label limits.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LRN-001.01",
+      "requirement": "Direct topic access and three depths.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LRN-001.02",
+      "requirement": "Optional refreshers and guided prediction.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LRN-001.03",
+      "requirement": "Reviewed content and recognition checks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LRN-001.04",
+      "requirement": "Founder learning journal.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXP-001.01",
+      "requirement": "Blank circuit build and run.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXP-001.02",
+      "requirement": "Parameter changes and saved experiments.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXP-001.03",
+      "requirement": "Compare reproducible runs.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXP-001.04",
+      "requirement": "End-to-end vertical slice accepted.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OPS-001.01",
+      "requirement": "Autosave and offline conflict recovery.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OPS-001.02",
+      "requirement": "Authorisation and tenant isolation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OPS-001.03",
+      "requirement": "Backup restore and rollback drill.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OPS-001.04",
+      "requirement": "Performance and accessibility tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OPS-001.05",
+      "requirement": "Pilot consent and reviewer signoff.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ELE-001.01",
+      "requirement": "Star delta and unbalance benchmarks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ELE-001.02",
+      "requirement": "DB wiring and cable models.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ELE-001.03",
+      "requirement": "MCB RCD earthing models.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ELE-001.04",
+      "requirement": "House fault missions validated.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MCH-001.01",
+      "requirement": "Equivalent circuit and nameplate models.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MCH-001.02",
+      "requirement": "Motor start torque slip validation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MCH-001.03",
+      "requirement": "Transformer losses and regulation validation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MCH-001.04",
+      "requirement": "Physical recognition labs.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-001.01",
+      "requirement": "Deterministic scan and I/O semantics.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-001.02",
+      "requirement": "Ladder compile and monitor.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-001.03",
+      "requirement": "Timers counters and fault tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-001.04",
+      "requirement": "Motor control closed-loop experiment.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-002.01",
+      "requirement": "ST FBD SFC shared runtime.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-002.02",
+      "requirement": "Analogue scaling PID and sensors.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-002.03",
+      "requirement": "HMI alarms trends and network faults.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PLC-002.04",
+      "requirement": "Closed-loop process validation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "REN-001.01",
+      "requirement": "PV irradiance and temperature.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "REN-001.02",
+      "requirement": "Battery SOC and inverter model.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "REN-001.03",
+      "requirement": "VFD and backup sizing experiments.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "REN-001.04",
+      "requirement": "Validation evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PWR-001.01",
+      "requirement": "Per-unit and load flow benchmarks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PWR-001.02",
+      "requirement": "SLD network editor.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PWR-001.03",
+      "requirement": "Fault analysis and phase conventions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PWR-001.04",
+      "requirement": "Reference solver and independent review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PRO-001.01",
+      "requirement": "Relay curves CT VT and coordination.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PRO-001.02",
+      "requirement": "Differential and breaker timing.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PRO-001.03",
+      "requirement": "Nonlinear harmonic network and resonance.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "PRO-001.04",
+      "requirement": "Standards edition and validation review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACA-001.01",
+      "requirement": "Versioned competency rubrics.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACA-001.02",
+      "requirement": "Assessment integrity and appeals.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACA-001.03",
+      "requirement": "Certificate verification and scope.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACA-001.04",
+      "requirement": "Pilot outcome evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TWN-001.01",
+      "requirement": "Network and functional twin import.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TWN-001.02",
+      "requirement": "Evidence provenance and private data.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TWN-001.03",
+      "requirement": "Competing hypotheses and uncertainty.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TWN-001.04",
+      "requirement": "Reviewable report and read-only integration.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-001.01",
+      "requirement": "Sandboxed custom models and sweeps.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-001.02",
+      "requirement": "Typed mechanical thermal hydraulic ports.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-001.03",
+      "requirement": "Co-simulation stability tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-001.04",
+      "requirement": "FEA CFD adapters validated for stated use.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-006.01",
+      "requirement": "Approve ownership and membership model.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-006.02",
+      "requirement": "Approve role/resource policy matrix and threat model.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-006.03",
+      "requirement": "Approve RLS, worker, cache, file and AI isolation design.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-006.04",
+      "requirement": "Approve data lifecycle and support access policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-007.01",
+      "requirement": "Approve accessible editor and assessment prototypes.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-007.02",
+      "requirement": "Approve WCAG 2.2 AA test matrix and accommodations.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-007.03",
+      "requirement": "Approve offline confidentiality and conflict policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-007.04",
+      "requirement": "Approve localisation and device/network budgets.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TEN-001.01",
+      "requirement": "Non-null tenant ownership and scoped foreign keys.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TEN-001.02",
+      "requirement": "Server membership verification and default deny.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TEN-001.03",
+      "requirement": "RLS and pooled connection isolation tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TEN-001.04",
+      "requirement": "Cross-tenant API, file, search, cache and job tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "TEN-001.05",
+      "requirement": "AI retrieval and result delivery isolation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IAM-001.01",
+      "requirement": "Scoped roles and resource grants.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IAM-001.02",
+      "requirement": "Multi-membership switching and revocation tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IAM-001.03",
+      "requirement": "Privileged MFA and audited support access.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IAM-001.04",
+      "requirement": "Invitation/session/recovery controls.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IAM-001.05",
+      "requirement": "Entitlements separate from authorisation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DATA-001.01",
+      "requirement": "Export and deletion with retention rules.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DATA-001.02",
+      "requirement": "Explicit sharing and revocation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DATA-001.03",
+      "requirement": "Audit events and protected logs.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DATA-001.04",
+      "requirement": "Confidential data and AI consent policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACC-001.01",
+      "requirement": "Keyboard placement and terminal wiring.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACC-001.02",
+      "requirement": "Screen reader component/net tree and diagnostics.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACC-001.03",
+      "requirement": "Accessible equations and chart tables.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACC-001.04",
+      "requirement": "Contrast focus zoom and reduced motion tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ACC-001.05",
+      "requirement": "Manual assistive technology review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LOC-001.01",
+      "requirement": "Externalised strings and locale formats.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LOC-001.02",
+      "requirement": "Versioned regional engineering profiles.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LOC-001.03",
+      "requirement": "Unit conversion and saved assumptions tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OFF-001.01",
+      "requirement": "Scoped caches and explicit offline eligibility.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OFF-001.02",
+      "requirement": "Autosave and idempotent sync.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OFF-001.03",
+      "requirement": "Conflict preservation and recovery.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "OFF-001.04",
+      "requirement": "Revocation reconnect and confidential cache tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXT-001.01",
+      "requirement": "Versioned plugin capability contract.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXT-001.02",
+      "requirement": "Sandbox and resource limits.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXT-001.03",
+      "requirement": "Fair queues and noisy-neighbour tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "EXT-001.04",
+      "requirement": "Revision conflict and compatibility tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-001.01",
+      "requirement": "Versioned question rubric attempt and submission schemas.",

@@ -1,0 +1,34 @@
+# Next actions
+
+1. Approve baseline and create repository.
+2. Establish issue/PR templates and reporting workflow.
+3. Confirm technical capacity and targeted reviewers.
+4. Author DC lessons and benchmark fixtures.
+5. Prototype first learning slice and re-estimate schedule.
+
+
+## v0.11 update
+Expand remaining 181 modules in dependency order; establish repository and CI; verify standards editions and model benchmarks.
+
+
+## v0.12 update
+Expand electronics, measurement and transformers; establish reference benchmark harness and source verification.
+
+
+## v0.13 update
+Expand residential/commercial installations, industrial wiring and electrical machines (33 modules); establish benchmark harness and source verification.
+
+
+## v0.14 update
+Expand drives (8), renewables (8), power systems (10), protection (8); implement benchmark harness and reporting automation.
+
+
+## v0.15 update
+Expand power quality (10), PLC (12), control (8), safety (9); establish benchmark harness and reporting automation.
+
+
+## v0.16 update
+39 additional expanded drafts: PQ 10, PLC 12, CTL 8, SAF 9. Total 164/191 expanded, 27 starter-only. Reference cases are author-generated, not independently verified; no implementation or acceptance. Next: TWN 8, RES 10, MEC 9; then benchmark harness, standards verification and repository automation.
+
+## v0.17 — 12 December 2026
+All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.

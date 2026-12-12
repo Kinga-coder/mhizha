@@ -1,0 +1,34 @@
+# Development log
+
+2026-12-12 | Documentation baseline v0.10 prepared; curriculum inventory, assurance and continuity specifications added. No code, tests, PRs or independent approvals. Next: repository and first benchmark.
+
+
+## v0.10 update
+191 topic-specific starter drafts added in curriculum/; all original IDs retained. Standards candidate mapping and application register added. No full module acceptance or standards edition verification claimed. Next: expand and independently check DC-01–DC-10 and MAT prerequisites, then proceed by curriculum dependency. Update register and evidence with every change.
+
+
+## v0.11 update
+v0.11: product renamed Mhizha by founder; DC-01–10 expanded; six proposed gates reconciled into CUR-002 and JSON register. No code or independent approval.
+
+
+## v0.12 update
+Expanded MAT-01–08, EM-01–06, AC-01–10 with equations, worked cases, fixture contracts, assessments and standards applications. Updated curriculum register. No software changes.
+
+
+## v0.13 update
+Expanded ELC-01–07, INS-01–08 and TRF-01–09 with equations, reference cases, virtual fixtures, assessment keys and candidate standards. No implementation or independent validation.
+
+
+## v0.14 update
+Expanded WIR-01–10, IND-01–08, MCH-01–15 with reference cases, fixture contracts, assessment answers and standards exercises. No software changes.
+
+
+## v0.15 update
+Expanded DRV-01–08, REN-01–08, PWR-01–10, PRT-01–08; updated curriculum register and handover. No independent review or software tests.
+
+
+## v0.16 update
+39 additional expanded drafts: PQ 10, PLC 12, CTL 8, SAF 9. Total 164/191 expanded, 27 starter-only. Reference cases are author-generated, not independently verified; no implementation or acceptance. Next: TWN 8, RES 10, MEC 9; then benchmark harness, standards verification and repository automation.
+
+## v0.17 — 12 December 2026
+All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.

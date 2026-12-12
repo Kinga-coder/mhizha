@@ -1,0 +1,30 @@
+# Changelog
+
+No software releases. Documentation v0.9: assurance, curriculum inventory and project continuity.
+
+
+## v0.11 update
+v0.11: Mhizha product identity; DC teaching expansion; tracker reconciliation.
+
+
+## v0.12 update
+Added 24 expanded curriculum drafts; preserved all existing module IDs.
+
+
+## v0.13 update
+Added 24 expanded teaching drafts; updated curriculum and project control records.
+
+
+## v0.14 update
+33 additional expanded curriculum drafts; register updated; 91/191 expanded.
+
+
+## v0.15 update
+34 expanded teaching drafts; 125 cumulative.
+
+
+## v0.16 update
+39 additional expanded drafts: PQ 10, PLC 12, CTL 8, SAF 9. Total 164/191 expanded, 27 starter-only. Reference cases are author-generated, not independently verified; no implementation or acceptance. Next: TWN 8, RES 10, MEC 9; then benchmark harness, standards verification and repository automation.
+
+## v0.17 — 12 December 2026
+All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
