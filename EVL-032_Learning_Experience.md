@@ -81,3 +81,7 @@ PRA-05–09 are mandatory learning and accessibility gates. Every applicable les
 
 ## v0.19 — engineering literacy and mobile access
 Require bidirectional recognition, technical vocabulary, instrument operation and independent practical assessment; mobile core workflow parity.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.

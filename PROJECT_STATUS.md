@@ -40,3 +40,7 @@ GitHub main exists; prior tree inventory verified 191 curriculum files and 36 sp
 
 ## v0.19 — engineering literacy and mobile access
 v0.19 adds seven mandatory requirement IDs pending formal mapping; no implementation or device tests yet.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.

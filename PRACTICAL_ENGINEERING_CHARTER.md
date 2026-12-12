@@ -27,3 +27,7 @@ All PRA requirements are proposed mandatory gates, not accepted criteria. Reconc
 
 ## v0.19 — engineering literacy and mobile access
 ENGINEERING_LITERACY_MOBILE.md adds mandatory LIT-01–04 and MOB-01–03 requirements; first workshop must demonstrate mobile practical competence.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.

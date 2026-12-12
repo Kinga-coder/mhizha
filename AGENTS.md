@@ -13,3 +13,7 @@ Read PRACTICAL_ENGINEERING_CHARTER.md and PRACTICAL_CURRICULUM.md first. Do not 
 
 ## v0.19 — engineering literacy and mobile access
 Read ENGINEERING_LITERACY_MOBILE.md. Do not treat mobile as a read-only lesson viewer; test core workshop tasks on touch devices and record evidence.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.

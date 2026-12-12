@@ -965,3 +965,7 @@ PRA-01–12 are pending mapping into existing packages and criteria; no acceptan
 
 ## v0.19 — engineering literacy and mobile access
 Map LIT-01–04 and MOB-01–03 into existing acceptance criteria or controlled additions before implementation; no acceptance claimed.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.

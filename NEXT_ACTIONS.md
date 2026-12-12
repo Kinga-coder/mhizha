@@ -40,3 +40,7 @@ All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 
 
 ## v0.19 — engineering literacy and mobile access
 Include literacy, instrumentation and mobile gates in practical audit and first DC workshop prototype.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.

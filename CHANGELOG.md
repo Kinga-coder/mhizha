@@ -36,3 +36,7 @@ v0.18: controlling practical engineering access charter and proposed solar pathw
 
 ## v0.19 — engineering literacy and mobile access
 v0.19: engineering literacy, instrumentation and mobile access requirements.
+
+
+## v0.20 — Contextual learning amendment
+Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.
