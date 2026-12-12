@@ -77,3 +77,7 @@ The 191 module IDs are retained. See CURRICULUM_REGISTER.csv, curriculum/ and ST
 ## v0.18 — controlling practical engineering amendment
 
 PRA-05–09 are mandatory learning and accessibility gates. Every applicable lesson must include practical transfer and independent competency assessment.
+
+
+## v0.19 — engineering literacy and mobile access
+Require bidirectional recognition, technical vocabulary, instrument operation and independent practical assessment; mobile core workflow parity.

@@ -23,3 +23,7 @@ A learner recognises a source, resistor, switch, fuse, wires and meter; reads ra
 
 ## Governance
 All PRA requirements are proposed mandatory gates, not accepted criteria. Reconcile into EVL-014 and FEATURE_REGISTER before implementation; preserve existing 74 packages/295 criteria until formally mapped. Review all 36 specs and 191 drafts against this charter, log gaps, and verify uploaded source integrity. No new lesson counts or approvals until evidence exists.
+
+
+## v0.19 — engineering literacy and mobile access
+ENGINEERING_LITERACY_MOBILE.md adds mandatory LIT-01–04 and MOB-01–03 requirements; first workshop must demonstrate mobile practical competence.

@@ -36,3 +36,7 @@ All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 
 ## v0.18 — controlling practical engineering amendment
 
 GitHub main exists; prior tree inventory verified 191 curriculum files and 36 specs. Exact byte-level baseline integrity remains unverified. v0.18 charter added; practical audit, tracker mapping, CI, implementation and independent acceptance remain outstanding.
+
+
+## v0.19 — engineering literacy and mobile access
+v0.19 adds seven mandatory requirement IDs pending formal mapping; no implementation or device tests yet.

@@ -9,3 +9,7 @@ Read EVL-001, EVL-003, EVL-014, EVL-034–036, HANDOVER and NEXT_ACTIONS before 
 ## v0.18 — controlling practical engineering amendment
 
 Read PRACTICAL_ENGINEERING_CHARTER.md and PRACTICAL_CURRICULUM.md first. Do not implement calculator-only lessons or solver-only first release. Record PRA requirement mapping, physical/schematic consistency and practical evidence in PRs.
+
+
+## v0.19 — engineering literacy and mobile access
+Read ENGINEERING_LITERACY_MOBILE.md. Do not treat mobile as a read-only lesson viewer; test core workshop tasks on touch devices and record evidence.

@@ -320,3 +320,7 @@ Add versioned curriculum records and acceptance evidence; reporting jobs consume
 ## v0.18 — controlling practical engineering amendment
 
 PRA-02–04 govern physical equipment, typed terminals, canonical connectivity, schematic synchronisation and virtual instruments. Physical representation must not create a second physics model.
+
+
+## v0.19 — engineering literacy and mobile access
+Apply LIT and MOB contracts for versioned symbol/equipment/instrument models and mobile/offline interaction.

@@ -36,3 +36,7 @@ All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 
 ## v0.18 — controlling practical engineering amendment
 
 1. Reconcile baseline integrity and audit 36 specs/191 modules against PRA requirements. 2. Map PRA gates to tracker and issue backlog. 3. Establish CI and canonical terminal/net contracts. 4. Prototype accessible physical/schematic workshop. 5. Build and independently verify DC workshop, then PV vertical slice.
+
+
+## v0.19 — engineering literacy and mobile access
+Include literacy, instrumentation and mobile gates in practical audit and first DC workshop prototype.

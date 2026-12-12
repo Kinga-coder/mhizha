@@ -32,3 +32,7 @@ All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 
 ## v0.18 — controlling practical engineering amendment
 
 v0.18: controlling practical engineering access charter and proposed solar pathway; coordinated amendments to core governance documents. Existing curriculum and tracker counts unchanged.
+
+
+## v0.19 — engineering literacy and mobile access
+v0.19: engineering literacy, instrumentation and mobile access requirements.
