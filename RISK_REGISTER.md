@@ -1,0 +1,21 @@
+# Mhizha risk register — v0.29
+Initial qualitative ratings; residual exposure and control effectiveness unverified. Owners to be assigned. Daily review scheduled approximately 08:00 CAT; first run pending. No automated release approval or main writes.
+
+| ID | Risk | Initial priority | Control and evidence target | Residual | Owner |
+|---|---|---|---|---|---|
+| R01 | Scope | Critical | Approved slice; change impact and deferred backlog | Unknown | Unassigned |
+| R02 | Engineering accuracy | Critical | Analytical and independent solver benchmarks | Unknown | Unassigned |
+| R03 | Realism | High | Rights-cleared assets; recognition and model review | Unknown | Unassigned |
+| R04 | Curriculum length | High | Prerequisite graph; measured workload and retention | Unknown | Unassigned |
+| R05 | Mobile performance | High | Representative device and offline tests | Unknown | Unassigned |
+| R06 | Independent verification | Critical | External reviewer and evidence gates | Unknown | Unassigned |
+| R07 | Cost | High | Budget and actual cost per milestone; variance review | Unknown | Unassigned |
+| R08 | Housekeeping | High | Canonical indexes; modular code; CI checks | Unknown | Unassigned |
+| R09 | AI errors | High | Source checks; independent tests; human review | Unknown | Unassigned |
+| R10 | Unsafe instruction | Critical | Safety-critical assessment gates; specialist review | Unknown | Unassigned |
+| R11 | Adoption | High | University discovery and learner pilot | Unknown | Unassigned |
+| R12 | Security and IP | High | Privacy, access, licensing and tenant tests | Unknown | Unassigned |
+| R13 | Planning stagnation | High | Time-bound gates and working demonstrations | Unknown | Unassigned |
+| R14 | Key-person dependency | High | Handover and reproducible environments | Unknown | Unassigned |
+
+Daily review: compare commits, PRs, issues, tests, tracker, evidence and prior report. Record changes, control evidence, residual rating/trend, mitigation, owner, due date, blockers and next three actions. Critical unresolved safety/security/engineering failures block dependent releases. Escalate scope and cost deviations for founder decision. No evidence means unverified. AI review does not replace independent qualified review. Link each corrective task to existing tracker IDs after reconciliation. No measured budget or acceptance claimed.

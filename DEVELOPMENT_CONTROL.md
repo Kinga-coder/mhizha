@@ -6,3 +6,6 @@ CTRL-04: Stage progression requires explicit evidence against each mandatory gat
 CTRL-05: Report progress by accepted criteria and stage gates, separately from authored/implemented counts. Unknown or unverified remains unknown. Include last checked commit, date, test commands/results, limitations and next three priorities.
 CTRL-06: CI should validate task IDs, links, status transitions and evidence references. Regular monitoring should report stale tasks, failed checks and blockers; do not claim monitoring or CI exists until configured. GitHub issues/PRs link to canonical IDs. No secrets.
 Current state: documentation only; source parity, formal mapping, audits, privacy, CI and independent review pending. No software acceptance.
+
+## v0.29 — Daily risk oversight
+See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily review protocol. Daily automated review configured; first run pending. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
