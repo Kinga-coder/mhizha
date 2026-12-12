@@ -1,2 +1,5 @@
 # Controlling baseline v0.26
 Mission and first release: PRACTICAL_ENGINEERING_CHARTER.md (PRA-01–12). Literacy/mobile/context: ENGINEERING_LITERACY_MOBILE.md (LIT-01–04, MOB-01–03, CTX-01–05). Tools/safety: TOOLS_WORKMANSHIP_SAFETY.md (TLS-01–02, SAF-P01–05). Causality: EVL-032 (CAU-01–04). Fidelity: REAL_WORLD_FIDELITY.md (RWF-01–08). Balance and links: CURRICULUM_BALANCE.md (BAL-01–07, LINK-01–05). These 52 requirements control conflicting older text; preserve original IDs and historical documents. This index is not a completed reconciliation. Existing 74 packages/295 criteria unchanged pending mapping. Every requirement needs tracker owner, acceptance test, evidence and review. First release DC workshop, then PV. No live plant control or licensing claim.
+
+## v0.27 — Repository housekeeping
+Start with [REPOSITORY_KEY.md](REPOSITORY_KEY.md). HK-01–06 are mandatory housekeeping controls. Prioritise inventory, canonical paths, script documentation, migration review and automated checks before substantial implementation. Target layout not yet migrated; CI, access and integrity checks pending.

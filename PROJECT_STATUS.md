@@ -68,3 +68,7 @@ Apply LINK-01–05 in CURRICULUM_BALANCE.md: canonical contextual links, progres
 
 ## v0.26 — Sprint 001 initiated
 See BASELINE_CONTROL.md, SPRINT_001.md, CURRICULUM_AUDIT.csv, SPEC_AUDIT.csv, curriculum/REFERENCE_DC-03.md and EQUIPMENT_MODEL_CONTRACT.md. Inventory established; audit not completed, reference draft unreviewed, no software implementation. Preserve existing acceptance counts.
+
+
+## v0.27 — Repository housekeeping
+Start with [REPOSITORY_KEY.md](REPOSITORY_KEY.md). HK-01–06 are mandatory housekeeping controls. Prioritise inventory, canonical paths, script documentation, migration review and automated checks before substantial implementation. Target layout not yet migrated; CI, access and integrity checks pending.
