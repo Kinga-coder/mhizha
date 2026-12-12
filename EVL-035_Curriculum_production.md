@@ -16,3 +16,7 @@ Apply RWF-01–08 in REAL_WORLD_FIDELITY.md to every module and lesson. Require 
 
 ## v0.24 — Curriculum balance
 Apply BAL-01–07 in CURRICULUM_BALANCE.md. Require finite pathways, progressive depth, reusable knowledge, realistic workload and measured completion without compromising essential competence or safety. Audit and tracker mapping pending; no implementation claimed.
+
+
+## v0.25 — Contextual knowledge links
+Apply LINK-01–05 in CURRICULUM_BALANCE.md: canonical contextual links, progressive explanations, preserved learning state, prerequisite and assessment controls, mobile/offline access and link validation. Audit and implementation pending.

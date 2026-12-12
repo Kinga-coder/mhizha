@@ -8,3 +8,12 @@ BAL-04: Prefer focused lessons with one coherent outcome, indicative 10–20 min
 BAL-05: Use competency maps and integrated practical projects to assess multiple outcomes efficiently; avoid redundant quizzes. Track completion separately from competence; allow pause/resume, mobile/offline, optional depth, remediation and reassessment. Do not bypass safety-critical outcomes.
 BAL-06: Audit all 191 existing drafts and proposed solar pathway for duplication, prerequisite sequencing, essential vs optional content, realistic workload and outcome coverage. Merge overlapping teaching where justified while retaining stable IDs and traceability; no arbitrary module-count targets. Develop one reference lesson and representative learner pilot before bulk rewrite.
 BAL-07: Measure actual time-on-task, completion, retention, transfer and assessment performance with representative learners, including low-cost mobile users. Revise scope based on evidence, not engagement alone. Independent subject review required. No implemented features, measured durations or acceptance claimed.
+
+
+## v0.25 — Contextual knowledge links
+LINK-01: Use stable canonical concept and lesson IDs with contextual deep links to definitions, equipment, instruments, equations, prerequisites and related lessons. Teach concepts fully at their canonical location; avoid unnecessary repetition.
+LINK-02: Provide progressive assistance: short inline definition, expandable contextual explanation and optional full lesson link. Main lesson remains coherent; required new knowledge and task-specific safety must not be hidden behind optional links.
+LINK-03: Preserve lesson position, experiment state and assessment integrity when opening references; provide return-to-lesson navigation, accessible touch/keyboard controls, offline reference packs and graceful missing-link handling. No external web dependency for essential learning.
+LINK-04: Distinguish required prerequisites from optional enrichment; offer diagnostic checks and remediation. Independent assessments enforce permitted reference policy. Track demonstrated competence separately from link visits.
+LINK-05: Audit canonical ownership, link integrity, circular prerequisites, duplicated content and mobile usability across all lessons. Automated link validation and learner testing required before acceptance. No implementation or audit completion claimed.
+
