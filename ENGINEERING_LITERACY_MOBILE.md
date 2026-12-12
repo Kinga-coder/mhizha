@@ -18,3 +18,7 @@ CTX-03: Lesson authoring must sequence explanation, recognition, prediction, gui
 CTX-04: Track exposure, guided practice and independent demonstrated competence separately for equipment, symbols, vocabulary and instruments. Revisit in increasingly complex systems; assess transfer with unfamiliar equipment variants and drawings. No credit for merely opening a library entry.
 CTX-05: Audit each of 191 existing drafts for contextual introductions, prerequisites, depth, practical tasks and assessments; record gaps and evidence. First DC and PV workshop release gates require embedded introductions and mobile-accessible interactions, not links to a separate library. No new acceptance counts or implementation claims until formal mapping and verification.
 
+
+
+## v0.21 — Contextual tools, workmanship and safety
+Apply TLS-01–02 and SAF-P01–05 in TOOLS_WORKMANSHIP_SAFETY.md as controlling requirements. Embed risk-proportionate safety and tool competence in lessons and practical assessments; safety-critical failures block competency acceptance. Audit and tracker mapping pending; no implementation or independent review claimed.

@@ -31,3 +31,7 @@ ENGINEERING_LITERACY_MOBILE.md adds mandatory LIT-01–04 and MOB-01–03 requir
 
 ## v0.20 — Contextual learning amendment
 Apply CTX-01–05 in ENGINEERING_LITERACY_MOBILE.md as controlling requirements. Embed equipment, symbols, language and instruments within sequenced lessons; library access alone does not satisfy learning or acceptance. Audit and tracker mapping pending; no implementation claimed.
+
+
+## v0.21 — Contextual tools, workmanship and safety
+Apply TLS-01–02 and SAF-P01–05 in TOOLS_WORKMANSHIP_SAFETY.md as controlling requirements. Embed risk-proportionate safety and tool competence in lessons and practical assessments; safety-critical failures block competency acceptance. Audit and tracker mapping pending; no implementation or independent review claimed.
