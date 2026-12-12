@@ -324,3 +324,7 @@ PRA-02–04 govern physical equipment, typed terminals, canonical connectivity, 
 
 ## v0.19 — engineering literacy and mobile access
 Apply LIT and MOB contracts for versioned symbol/equipment/instrument models and mobile/offline interaction.
+
+
+## v0.23 — Universal real-world fidelity
+Apply RWF-01–08 in REAL_WORLD_FIDELITY.md to every module and lesson. Require recognisable equipment and authentic engineering context, linked representations, realistic actions and evidence of transfer; abstractions require justification. Mobile and independent review gates apply. Audit and tracker mapping pending; no implementation claimed.

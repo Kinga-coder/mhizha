@@ -282,3 +282,7 @@ Product name is Mhizha (formerly EVL); existing EVL document identifiers are imm
 ## v0.18 — controlling practical engineering amendment
 
 Replace the earlier 'simulation platform with an academy attached' framing with the mission and five integrated environments in PRACTICAL_ENGINEERING_CHARTER.md. The first release is the practical DC workshop gate, not a solver-only slice.
+
+
+## v0.23 — Universal real-world fidelity
+Apply RWF-01–08 in REAL_WORLD_FIDELITY.md to every module and lesson. Require recognisable equipment and authentic engineering context, linked representations, realistic actions and evidence of transfer; abstractions require justification. Mobile and independent review gates apply. Audit and tracker mapping pending; no implementation claimed.

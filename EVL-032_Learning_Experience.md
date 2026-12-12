@@ -98,3 +98,7 @@ CAU-03: Teach action → physical mechanism → parameter → equation/model →
 CAU-04: Assess causal reasoning, prediction, measurement and corrective decisions, not only numerical substitution. Audit all applicable lessons and first DC/PV workshops for explanatory gaps. No new acceptance counts or implementation claims.
 Example: contact resistance lesson introduces microscopic contact spots, pressure, oxidation, crimp compatibility and damage; uses hypothetical measured resistance cases to calculate I²R and voltage drop, not invented torque-to-resistance law. Temperature requires thermal model. Actual work requires appropriate isolation and supervision.
 
+
+
+## v0.23 — Universal real-world fidelity
+Apply RWF-01–08 in REAL_WORLD_FIDELITY.md to every module and lesson. Require recognisable equipment and authentic engineering context, linked representations, realistic actions and evidence of transfer; abstractions require justification. Mobile and independent review gates apply. Audit and tracker mapping pending; no implementation claimed.

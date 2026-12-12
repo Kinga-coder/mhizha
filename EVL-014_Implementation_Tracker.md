@@ -977,3 +977,7 @@ Apply TLS-01–02 and SAF-P01–05 in TOOLS_WORKMANSHIP_SAFETY.md as controlling
 
 ## v0.22 — Physical causality
 Apply CAU-01–04 in EVL-032: explain physical causes and measurement before parameter manipulation; distinguish illustrative scenarios from validated models. Audit and tracker mapping pending.
+
+
+## v0.23 — Universal real-world fidelity
+Apply RWF-01–08 in REAL_WORLD_FIDELITY.md to every module and lesson. Require recognisable equipment and authentic engineering context, linked representations, realistic actions and evidence of transfer; abstractions require justification. Mobile and independent review gates apply. Audit and tracker mapping pending; no implementation claimed.
