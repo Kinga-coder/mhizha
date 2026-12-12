@@ -1,0 +1,7 @@
+# Agent instructions
+
+Read EVL-001, EVL-003, EVL-014, EVL-034–036, HANDOVER and NEXT_ACTIONS before work. Use scoped issue and criterion IDs. Do not invent tests or approvals. Keep code modular; document assumptions. Run actual tests and record outputs; update log, handover, issues and acceptance evidence each session. No credentials in records. Do not mark merged work accepted without evidence and reviewer.
+
+
+## v0.10 update
+191 topic-specific starter drafts added in curriculum/; all original IDs retained. Standards candidate mapping and application register added. No full module acceptance or standards edition verification claimed. Next: expand and independently check DC-01–DC-10 and MAT prerequisites, then proceed by curriculum dependency. Update register and evidence with every change.

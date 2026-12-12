@@ -1,0 +1,34 @@
+# Project status — initial static snapshot
+
+36 specification drafts; 74 packages; 289 criteria; 0 accepted. 191 curriculum module outlines; 1 sample lesson draft; no reviewed lessons or verified models. No repository automation configured. Source: v0.9 documents, not live GitHub.
+
+
+## v0.10 update
+191 topic-specific starter drafts added in curriculum/; all original IDs retained. Standards candidate mapping and application register added. No full module acceptance or standards edition verification claimed. Next: expand and independently check DC-01–DC-10 and MAT prerequisites, then proceed by curriculum dependency. Update register and evidence with every change.
+
+
+## v0.11 update
+36 specification drafts; 74 packages; 295 criteria; 0 accepted. 191 starter modules, of which 10 DC modules expanded; 181 remain at starter level. No live repository automation or independent reviews.
+
+
+## v0.12 update
+34 expanded drafts / 191; 157 starter-only. 36 specifications, 74 packages, 295 criteria unchanged. No independent acceptance or live automation.
+
+
+## v0.13 update
+58 expanded drafts / 191; 133 starter-only. 36 specifications, 74 packages, 295 criteria unchanged. No independent acceptance or live automation.
+
+
+## v0.14 update
+91 expanded drafts / 191; 100 starter-only. No independent acceptance or live automation.
+
+
+## v0.15 update
+125 expanded drafts / 191; 66 starter-only. No independent acceptance or live automation.
+
+
+## v0.16 update
+39 additional expanded drafts: PQ 10, PLC 12, CTL 8, SAF 9. Total 164/191 expanded, 27 starter-only. Reference cases are author-generated, not independently verified; no implementation or acceptance. Next: TWN 8, RES 10, MEC 9; then benchmark harness, standards verification and repository automation.
+
+## v0.17 — 12 December 2026
+All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
