@@ -27,3 +27,6 @@ EVL-035 and CURRICULUM_REGISTER.csv establish complete planned inventory; author
 
 ## v0.10 curriculum and standards integration
 The 191 module IDs are retained. See CURRICULUM_REGISTER.csv, curriculum/ and STANDARDS_REGISTER.md. Each module has a topic-specific starter explanation and investigation, not a complete reviewed lesson. Standards application is a distinct acceptance gate: edition, jurisdiction, scope, authorised source, evidence and conclusion must be recorded. No unsupported compliance claim. Track authored, expanded, source reviewed, engineering verified, implemented, learner tested and accepted separately.
+
+## v0.24 — Curriculum balance
+Apply BAL-01–07 in CURRICULUM_BALANCE.md. Require finite pathways, progressive depth, reusable knowledge, realistic workload and measured completion without compromising essential competence or safety. Audit and tracker mapping pending; no implementation claimed.

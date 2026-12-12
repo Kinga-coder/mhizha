@@ -12,3 +12,7 @@ The 191 module IDs are retained. See CURRICULUM_REGISTER.csv, curriculum/ and ST
 
 ## v0.23 — Universal real-world fidelity
 Apply RWF-01–08 in REAL_WORLD_FIDELITY.md to every module and lesson. Require recognisable equipment and authentic engineering context, linked representations, realistic actions and evidence of transfer; abstractions require justification. Mobile and independent review gates apply. Audit and tracker mapping pending; no implementation claimed.
+
+
+## v0.24 — Curriculum balance
+Apply BAL-01–07 in CURRICULUM_BALANCE.md. Require finite pathways, progressive depth, reusable knowledge, realistic workload and measured completion without compromising essential competence or safety. Audit and tracker mapping pending; no implementation claimed.
