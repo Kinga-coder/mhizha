@@ -1,6 +1,6 @@
 # RES-05 — Convergence studies
 
-Baseline v0.10 | Starter teaching draft | Not reviewed or approved
+Baseline v0.11 | Starter teaching draft | Not reviewed or approved
 
 ## Learning outcome
 Explain Convergence studies; predict, test and justify the result in the stated fixture.
@@ -29,3 +29,20 @@ Change one input or introduce a relevant fault in the fixture without showing th
 - [ ] Add equipment recognition, practical application and misconception feedback where applicable.
 - [ ] Review assessment, accessibility and learner outcomes.
 - [ ] Independent engineering/content acceptance for intended use.
+
+## Expanded teaching draft — v0.17
+
+### Principle and engineering interpretation
+Convergence measures error reduction as discretisation is refined.
+
+### Worked reference case
+Errors 0.04,0.02,0.01 at steps 0.2,0.1,0.05 imply observed order log(2)/log(2)=1.
+
+### Interactive experiment specification
+Run explicit Euler decay at three stable steps; compare final error against exact solution. Include prediction, reset, accessible numerical table and exportable inputs/results.
+
+### Independent assessment and answer key (author draft)
+Errors 0.04,0.01,0.0025 under halving imply order 2 in the observed range. Require the learner to show reasoning and identify assumptions before revealing the answer.
+
+### Assurance and standards
+Candidate references: JCGM 100; ISO/IEC 17025 (laboratory competence where applicable); ASME V&V series (domain-specific). Verify applicability and edition before normative claims. Synthetic teaching cases only; no independent verification or implementation.
