@@ -72,3 +72,7 @@ See BASELINE_CONTROL.md, SPRINT_001.md, CURRICULUM_AUDIT.csv, SPEC_AUDIT.csv, cu
 
 ## v0.27 — Repository housekeeping
 Start with [REPOSITORY_KEY.md](REPOSITORY_KEY.md). HK-01–06 are mandatory housekeeping controls. Prioritise inventory, canonical paths, script documentation, migration review and automated checks before substantial implementation. Target layout not yet migrated; CI, access and integrity checks pending.
+
+
+## v0.28 — Live development control
+Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP.md](ROADMAP.md). Update affected tracker, to-do, evidence and handover every work session; gate transitions require recorded verification and approval. Next: source integrity, specification reconciliation, curriculum audit/reference review. No stage accepted; CI and monitoring pending.

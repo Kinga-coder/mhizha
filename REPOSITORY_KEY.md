@@ -95,3 +95,7 @@ HK-03 Every script has documented invocation, prerequisites, side effects, expec
 HK-04 Require automated link, import, test and secret checks in CI; update indexes with each change. Branch protection and least privilege pending verification.
 HK-05 Keep developer onboarding, architecture decisions, handover, defect register and engineering evidence current; report housekeeping defects and ownership. Review repo privacy before adding sensitive material.
 HK-06 Repository access key means navigation/naming legend here; authentication credentials managed separately via GitHub permissions and secret stores.
+
+
+## v0.28 — Live development control
+Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP.md](ROADMAP.md). Update affected tracker, to-do, evidence and handover every work session; gate transitions require recorded verification and approval. Next: source integrity, specification reconciliation, curriculum audit/reference review. No stage accepted; CI and monitoring pending.

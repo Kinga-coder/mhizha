@@ -36,3 +36,7 @@ All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 
 ## v0.18 — controlling practical engineering amendment
 
 Founder-approved direction: bridge laboratory access gap through practical engineering environments. Read charter first; audit existing docs before coding. First release is the DC workshop gate, followed by PV. No software or independent acceptance claimed.
+
+
+## v0.28 — Live development control
+Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP.md](ROADMAP.md). Update affected tracker, to-do, evidence and handover every work session; gate transitions require recorded verification and approval. Next: source integrity, specification reconciliation, curriculum audit/reference review. No stage accepted; CI and monitoring pending.
