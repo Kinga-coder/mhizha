@@ -5,3 +5,7 @@ Read EVL-001, EVL-003, EVL-014, EVL-034–036, HANDOVER and NEXT_ACTIONS before 
 
 ## v0.10 update
 191 topic-specific starter drafts added in curriculum/; all original IDs retained. Standards candidate mapping and application register added. No full module acceptance or standards edition verification claimed. Next: expand and independently check DC-01–DC-10 and MAT prerequisites, then proceed by curriculum dependency. Update register and evidence with every change.
+
+## v0.18 — controlling practical engineering amendment
+
+Read PRACTICAL_ENGINEERING_CHARTER.md and PRACTICAL_CURRICULUM.md first. Do not implement calculator-only lessons or solver-only first release. Record PRA requirement mapping, physical/schematic consistency and practical evidence in PRs.

@@ -278,3 +278,7 @@ The 191 module IDs are retained. See CURRICULUM_REGISTER.csv, curriculum/ and ST
 
 ## v0.11 update
 Product name is Mhizha (formerly EVL); existing EVL document identifiers are immutable for traceability.
+
+## v0.18 — controlling practical engineering amendment
+
+Replace the earlier 'simulation platform with an academy attached' framing with the mission and five integrated environments in PRACTICAL_ENGINEERING_CHARTER.md. The first release is the practical DC workshop gate, not a solver-only slice.

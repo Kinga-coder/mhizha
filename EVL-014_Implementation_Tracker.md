@@ -956,3 +956,8 @@ Status: Not started. PR/SHA/test artifact/date: pending.
 
 EVL-034/035/036 add assurance, curriculum and monitoring packages; per-module evidence is separate from feature acceptance.
 
+
+
+## v0.18 — controlling practical engineering amendment
+
+PRA-01–12 are pending mapping into existing packages and criteria; no acceptance or count change. First milestone is the complete DC workshop gate.

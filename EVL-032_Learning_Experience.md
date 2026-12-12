@@ -73,3 +73,7 @@ Module production register and per-module learning acceptance governed by EVL-03
 
 ## v0.10 curriculum and standards integration
 The 191 module IDs are retained. See CURRICULUM_REGISTER.csv, curriculum/ and STANDARDS_REGISTER.md. Each module has a topic-specific starter explanation and investigation, not a complete reviewed lesson. Standards application is a distinct acceptance gate: edition, jurisdiction, scope, authorised source, evidence and conclusion must be recorded. No unsupported compliance claim. Track authored, expanded, source reviewed, engineering verified, implemented, learner tested and accepted separately.
+
+## v0.18 — controlling practical engineering amendment
+
+PRA-05–09 are mandatory learning and accessibility gates. Every applicable lesson must include practical transfer and independent competency assessment.

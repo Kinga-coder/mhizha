@@ -28,3 +28,7 @@ Added 24 expanded teaching drafts; updated curriculum and project control record
 
 ## v0.17 — 12 December 2026
 All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
+
+## v0.18 — controlling practical engineering amendment
+
+v0.18: controlling practical engineering access charter and proposed solar pathway; coordinated amendments to core governance documents. Existing curriculum and tracker counts unchanged.

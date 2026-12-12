@@ -32,3 +32,7 @@
 
 ## v0.17 — 12 December 2026
 All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
+
+## v0.18 — controlling practical engineering amendment
+
+GitHub main exists; prior tree inventory verified 191 curriculum files and 36 specs. Exact byte-level baseline integrity remains unverified. v0.18 charter added; practical audit, tracker mapping, CI, implementation and independent acceptance remain outstanding.

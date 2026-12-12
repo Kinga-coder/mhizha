@@ -316,3 +316,7 @@ All 33 controlled documents are drafted; approval and implementation remain sepa
 ## v0.9 coordinated amendment
 
 Add versioned curriculum records and acceptance evidence; reporting jobs consume GitHub events with stale markers. No new physics engine for explainers.
+
+## v0.18 — controlling practical engineering amendment
+
+PRA-02–04 govern physical equipment, typed terminals, canonical connectivity, schematic synchronisation and virtual instruments. Physical representation must not create a second physics model.

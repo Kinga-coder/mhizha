@@ -32,3 +32,7 @@ Expand power quality (10), PLC (12), control (8), safety (9); establish benchmar
 
 ## v0.17 — 12 December 2026
 All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
+
+## v0.18 — controlling practical engineering amendment
+
+1. Reconcile baseline integrity and audit 36 specs/191 modules against PRA requirements. 2. Map PRA gates to tracker and issue backlog. 3. Establish CI and canonical terminal/net contracts. 4. Prototype accessible physical/schematic workshop. 5. Build and independently verify DC workshop, then PV vertical slice.

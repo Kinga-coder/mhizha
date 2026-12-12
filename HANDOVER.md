@@ -32,3 +32,7 @@ Next: PQ, PLC, control and safety. Review synthetic reference cases and standard
 
 ## v0.17 — 12 December 2026
 All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
+
+## v0.18 — controlling practical engineering amendment
+
+Founder-approved direction: bridge laboratory access gap through practical engineering environments. Read charter first; audit existing docs before coding. First release is the DC workshop gate, followed by PV. No software or independent acceptance claimed.
