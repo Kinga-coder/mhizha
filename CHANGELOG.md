@@ -60,3 +60,7 @@ Apply BAL-01–07 in CURRICULUM_BALANCE.md. Require finite pathways, progressive
 
 ## v0.25 — Contextual knowledge links
 Apply LINK-01–05 in CURRICULUM_BALANCE.md: canonical contextual links, progressive explanations, preserved learning state, prerequisite and assessment controls, mobile/offline access and link validation. Audit and implementation pending.
+
+
+## v0.26 — Sprint 001 initiated
+See BASELINE_CONTROL.md, SPRINT_001.md, CURRICULUM_AUDIT.csv, SPEC_AUDIT.csv, curriculum/REFERENCE_DC-03.md and EQUIPMENT_MODEL_CONTRACT.md. Inventory established; audit not completed, reference draft unreviewed, no software implementation. Preserve existing acceptance counts.

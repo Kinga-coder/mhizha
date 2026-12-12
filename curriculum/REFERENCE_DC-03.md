@@ -1,0 +1,20 @@
+# Reference lesson draft — DC-03: Why current changes in a resistive circuit
+Not published; 25–35 minutes indicative, untested. Prerequisites DC voltage/current and basic safety; contextual links to canonical concepts pending mapping. Outcome: recognise, assemble virtually, predict, measure and diagnose a low-voltage resistive circuit.
+
+## Core learning
+A technician investigating a small DC test load needs to know whether the source, switch, wiring or load explains an unexpected reading. A resistor opposes current: electrons transfer energy to the material through scattering. For an ohmic resistor at fixed temperature, V=IR. Resistance depends on material, geometry and temperature; R=ρL/A for a uniform conductor. A resistor converts electrical energy to heat. Power P=VI. Real resistors have power and temperature limits; a lamp may not behave ohmically.
+
+## Recognise equipment in context
+Use rights-cleared photographs and recognisable interactive models of an isolated current-limited bench DC supply, guarded power resistor, switch, fuse holder, insulated leads and digital multimeter. Show actual terminal labels, symbol and function together. Supply voltage control changes electrical potential difference; switch interrupts path; fuse protects against specified overcurrent conditions, not all hazards. Resistor value and wattage are distinct. Meter voltage mode measures potential difference across two points; current mode measures through a branch and has low input resistance. Incorrect placement can create a short. Introduce lead inspection and correct tool selection before virtual assembly. No actual live work instruction.
+
+## Virtual fixture
+Generic 0–12 V isolated supply, 0.5 A current limit; 100 Ω and 220 Ω nominal 5 W resistors, ideal switch and leads, virtual fuse with no trip dynamics in normal fixture. Values are fictional training parameters, not product ratings. Use recognisable supply controls and resistor markings, tap-to-connect terminals, synchronized schematic and physical view. At 12 V/100 Ω expect 0.12 A and 1.44 W; at 6 V expect 0.06 A and 0.36 W; at 12 V/220 Ω expect 0.054545 A and 0.654545 W. Ideal meter model initially, disclose limitations. Open switch: zero current, source voltage across open switch in this fixture. No thermal prediction. Out-of-scope short/overcurrent: stop and explain, not silently clamp or simulate fuse timing.
+
+## Guided investigation
+Predict before adjusting supply voltage; compare measured current; replace virtual resistor only with supply disabled; explain why higher resistance reduces current at fixed voltage. Inspect virtual leads, choose meter mode and ports, measure voltage across load and current through branch. Hidden open lead: compare expected and observed readings, isolate virtually, inspect continuity using de-energised model, report evidence. Provide keyboard and text equivalent, reset, save/reopen, offline fixture. Optional deeper content: microscopic conduction, temperature coefficient, instrument loading.
+
+## Independent assessment (author key separate)
+Given 9 V and 220 Ω, predict current and power, assemble virtual circuit, select meter mode and placement, identify hidden open lead and explain correction. Key: 0.040909 A, 0.368182 W; zero branch current for open lead. Rubric recognition 15, prediction 20, assembly 20, measurement 20, diagnosis 15, explanation 10. Safety-critical wrong current-mode placement across source or resistance test on energised circuit blocks pass; remediate and reassess. Hide key in learner mode. Transfer: identify unfamiliar real supply/resistor/meter photographs and explain supervised test plan.
+
+## Evidence gates
+Actual assets and symbol conventions pending; verify rights, ratings and IEC candidate references; independent solver and subject review pending; learner timing and mobile tests pending. This is a reference draft, not a working lab. Original DC-03 retained; its 24 W example is theoretical, not this fixture.
