@@ -1,0 +1,2 @@
+# Next tasks
+Reconcile baseline and review equipment contract before integration. Run Node test file in CI, compare ngspice, implement general canonical graph and instrument model, rights-cleared assets, mobile editor and practical assessment. No dependencies approved.
