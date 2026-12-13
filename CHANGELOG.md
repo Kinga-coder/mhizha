@@ -84,3 +84,7 @@ Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOU
 
 ## v0.31 — Preliminary licence screening
 See [EXTERNAL_RESOURCE_LICENSE_REVIEW.md](EXTERNAL_RESOURCE_LICENSE_REVIEW.md): all ten screened, five permissive licence texts inspected, two MIT declarations pending file confirmation, three mixed/restricted. No adoption approved. Pin versions and audit selected components before use. Prior UNVERIFIED rows remain historical.
+
+
+## v0.32 — Technical screening
+See [technical review](EXTERNAL_RESOURCE_TECHNICAL_REVIEW.md), [DC evidence](evidence/external/DC_LINEAR_ALGEBRA_SCREEN.md), [reproduction script](scripts/evaluate_dc_linear_algebra.py). Four analytical fixture comparisons passed using SciPy in evaluation environment. No adoption approval; ngspice/pvlib unavailable, revision and dependency audit pending. No stage accepted.
