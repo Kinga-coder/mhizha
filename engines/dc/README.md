@@ -1,0 +1,2 @@
+# Experimental DC fixture
+Run `node tests/dc/fixture.test.mjs` from repository root. No external dependencies. Fixed series topology, ideal source and resistor; not a general solver. No fuse dynamics, current limiting, arbitrary wiring, actual current meter, physical assets or UI. Unsupported connections rejected; incomplete topology voltage not inferred. Virtual only. No release approval.

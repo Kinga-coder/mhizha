@@ -1,0 +1,2 @@
+# Experimental fixture evidence
+18 assertions executed in JavaScript evaluation isolate against exact function bodies exported to fixture.mjs. All passed: 12V, 6V, 220 ohm, power, open switch, disabled, missing lead, missing lead voltage unknown, short rejected, NaN, zero R, live resistance, voltage, reverse probes, current unsupported, duplicate, null, reverse wire. Node module test runner not executed in this environment; independent ngspice, physical validation and CI pending. Prototype is isolated from main. Sprint gates A/B remain open; no progression approved.
