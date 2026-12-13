@@ -13,3 +13,6 @@ No candidate approved. License metadata is preliminary, not legal clearance; blo
 | EXT-008 | [OpenModelica/OpenModelica](https://github.com/OpenModelica/OpenModelica) | multiphysics | UNVERIFIED | UNVERIFIED | Candidate |
 | EXT-009 | [xyflow/xyflow](https://github.com/xyflow/xyflow) | schematic editor | UNVERIFIED | UNVERIFIED | Candidate |
 | EXT-010 | [scipy/scipy](https://github.com/scipy/scipy) | numerical methods | UNVERIFIED | UNVERIFIED | Candidate |
+
+## v0.31 — Preliminary licence screening
+See [EXTERNAL_RESOURCE_LICENSE_REVIEW.md](EXTERNAL_RESOURCE_LICENSE_REVIEW.md): all ten screened, five permissive licence texts inspected, two MIT declarations pending file confirmation, three mixed/restricted. No adoption approved. Pin versions and audit selected components before use. Prior UNVERIFIED rows remain historical.

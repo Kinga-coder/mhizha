@@ -80,3 +80,7 @@ See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily revie
 
 ## v0.30 — External resource workstream
 Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Daily review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
+
+
+## v0.31 — Preliminary licence screening
+See [EXTERNAL_RESOURCE_LICENSE_REVIEW.md](EXTERNAL_RESOURCE_LICENSE_REVIEW.md): all ten screened, five permissive licence texts inspected, two MIT declarations pending file confirmation, three mixed/restricted. No adoption approved. Pin versions and audit selected components before use. Prior UNVERIFIED rows remain historical.
