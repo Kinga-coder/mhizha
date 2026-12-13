@@ -1,0 +1,2 @@
+# Third-party notices
+No third-party code or assets incorporated by this workstream. Add actual copyright notices, license texts, attribution, modifications and source-offer obligations before distribution. This is not a completed audit of existing repository content.

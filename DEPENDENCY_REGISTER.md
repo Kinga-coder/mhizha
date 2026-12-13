@@ -1,0 +1,2 @@
+# Approved dependency register
+No external dependencies approved under this policy. Record ID, version/commit, checksum, SPDX expression, source, transitive dependencies/SBOM, integration boundary, obligations, owner, security review, verification and replacement plan before adoption.

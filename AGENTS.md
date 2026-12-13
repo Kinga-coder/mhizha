@@ -53,3 +53,7 @@ Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP
 
 ## v0.29 — Daily risk oversight
 See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily review protocol. Daily automated review configured; first run pending. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
+
+
+## v0.30 — External resource workstream
+Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Daily review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
