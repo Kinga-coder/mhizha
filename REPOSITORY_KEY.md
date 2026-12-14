@@ -1,4 +1,4 @@
-# Mhizha repository key — v0.27
+# Mhizha repository key — Task 001
 Start here for navigation. Current paths below are actual repository paths; target folders are proposed, not yet migrated.
 
 ## Read in order
@@ -11,6 +11,9 @@ Start here for navigation. Current paths below are actual repository paths; targ
 7. [Handover](HANDOVER.md)
 
 ## Current document index
+See [authority and exceptions](BASELINE_CONTROL.md), [script index](scripts/README.md), [verifier](scripts/verify_integrity.py), [tests](scripts/test_integrity.py), [CI](.github/workflows/integrity.yml) and [evidence](ENGINEERING_EVIDENCE.md). Earlier version notes describe their respective snapshots.
+
+- [REPOSITORY_KEY.md](REPOSITORY_KEY.md)
 - [AGENTS.md](AGENTS.md)
 - [BASELINE_CONTROL.md](BASELINE_CONTROL.md)
 - [CHANGELOG.md](CHANGELOG.md)
@@ -101,12 +104,12 @@ HK-06 Repository access key means navigation/naming legend here; authentication 
 Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP.md](ROADMAP.md). Update affected tracker, to-do, evidence and handover every work session; gate transitions require recorded verification and approval. Next: source integrity, specification reconciliation, curriculum audit/reference review. No stage accepted; CI and monitoring pending.
 
 
-## v0.29 — Daily risk oversight
-See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily review protocol. Daily automated review configured; first run pending. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
+## v0.29 — Risk oversight (cadence updated 2026-12-14)
+See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and weekly independent review protocol. Escalate critical issues immediately. Execution unverified. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
 
 
 ## v0.30 — External resource workstream
-Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Daily review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
+Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Weekly independent review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
 
 
 ## v0.31 — Preliminary licence screening

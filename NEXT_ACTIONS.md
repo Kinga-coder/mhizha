@@ -1,3 +1,13 @@
+# Next Actions · TASK-001 · 2026-12-14 UTC
+
+1. Founder to supply the original v0.17 archive and Mhizha Start Skill with provenance for BL-001. Compare every source blob and document intentional amendments.
+2. DOC-001.02 · reconcile the 55 amendment IDs and later controls with existing criteria, owners, tests and reviewers. Resolve BL-002 before Gate A approval.
+3. P0-004.02–03 · confirm Actions runs, access, privacy, branch protection and remaining CI controls. Continue S02 review only within approved scope.
+
+Manual snapshot at fc393bc plus Task 001 changes. Live sync unavailable. Earlier entries below are historical and may be stale.
+
+---
+
 # Next actions
 
 1. Approve baseline and create repository.
@@ -78,12 +88,12 @@ Start with [REPOSITORY_KEY.md](REPOSITORY_KEY.md). HK-01–06 are mandatory hous
 Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP.md](ROADMAP.md). Update affected tracker, to-do, evidence and handover every work session; gate transitions require recorded verification and approval. Next: source integrity, specification reconciliation, curriculum audit/reference review. No stage accepted; CI and monitoring pending.
 
 
-## v0.29 — Daily risk oversight
-See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily review protocol. Daily automated review configured; first run pending. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
+## v0.29 — Risk oversight (cadence updated 2026-12-14)
+See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and weekly independent review protocol. Escalate critical issues immediately. Execution unverified. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
 
 
 ## v0.30 — External resource workstream
-Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Daily review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
+Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Weekly independent review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
 
 
 ## v0.31 — Preliminary licence screening

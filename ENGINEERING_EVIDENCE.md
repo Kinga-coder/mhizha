@@ -1,3 +1,16 @@
+# Engineering Evidence · TASK-001 · 2026-12-14 UTC
+
+[Task record](BASELINE_CONTROL.md) · P0-004.03, MON-001.03 · local structural checks only. Approval and independent review pending. [Existing DC screen](evidence/external/DC_LINEAR_ALGEBRA_SCREEN.md) is preliminary evaluation evidence only and was not rerun here.
+
+Local Linux, Python 3.12.14, 2026-12-14 UTC. Initial verification rejected STD-001-A under a numeric-only assumption and exposed an unindexed DC screen. Corrected the parser and evidence index.
+
+- `python3 -B scripts/verify_integrity.py` passed all three checks. 74 packages, 295 matching unique criteria, 0 accepted. 36 specification and 191 module blobs match inventories. 55 amendment IDs, governance files, JSON, inline file links and evidence index passed.
+- `python3 -B -m unittest discover -s scripts -v` ran 14 tests, OK. Includes malformed JSON, duplicate IDs, altered text, broken links, evidence omission, stale inventory, missing governance content and unsupported status changes.
+
+Manual snapshot at fc393bc plus Task 001 changes. Live sync unavailable. Earlier entries below are historical and may be stale.
+
+---
+
 # Engineering evidence
 
 No executed tests or independent reviews. Candidate DC-03 analytical fixture: 12 V / 10 Ω = 1.2 A; P=14.4 W. Record exact model, SHA, reference, tolerance, actual, reviewer and decision when executed.
