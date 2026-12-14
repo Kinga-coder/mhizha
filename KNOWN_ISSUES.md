@@ -1,4 +1,8 @@
-# Known Issues · TASK-001 · 2026-12-14 UTC
+# Known Issues · TASK-002 · 2026-12-14 UTC
+
+BL-001 open · founder archive and operational skill unavailable. Git history comparison cannot prove source parity. BL-002 open · documentary audit completed, 55 source IDs retained, 13 unmapped and 42 candidate relationships pending decision. BL-003 open · Task 001 hosted CI succeeded at c1e96e4. Public distribution and access safeguards require founder review. See [risk findings](GATE_A.md).
+
+## Historical TASK-001 snapshot
 
 - BL-001 · high · Gate A blocked. Founder input needed. Git import 02f552c contains only a JSON fragment. EVL-014 recovery restores logical coverage. Original v0.17 archive and named Start Skill unavailable. Obtain originals and compare against import before claiming parity.
 - BL-002 · high · DOC-001.02 · reviewer unassigned. BASELINE_CONTROL ranges enumerate 55 vs stated 52. EVL-014 omits a LINK amendment heading. Map without renumbering or assuming coverage. Confirm six exceptional CUR-002 IDs and resolve historical version references.

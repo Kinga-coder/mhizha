@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import unquote, urlsplit
+from authority import authority
 
 ROOT = Path(__file__).resolve().parents[1]
 TRACKER = "EVL-014_Implementation_Tracker.md"
@@ -201,7 +202,7 @@ def documents(root):
 
 def verify(root):
     errors = []
-    for check in (register, inventory, documents):
+    for check in (register, inventory, documents, authority):
         try:
             print("PASS", check(root))
         except (ValueError, OSError, KeyError, csv.Error, TypeError) as error:

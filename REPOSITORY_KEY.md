@@ -1,4 +1,6 @@
 # Mhizha repository key — Task 001
+
+TASK-002 · [Gate A](GATE_A.md) · [conflicts](CONFLICTS.csv) · [amendment matrix](AMENDMENTS.csv) · [source parity](SOURCE_PARITY.md) · [historical Git blobs](GIT_HISTORY.csv) · [script index](scripts/README.md). All pending review at the PR #2 baseline.
 Start here for navigation. Current paths below are actual repository paths; target folders are proposed, not yet migrated.
 
 ## Read in order
