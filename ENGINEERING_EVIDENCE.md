@@ -1,4 +1,8 @@
-# Engineering Evidence · TASK-001 · 2026-12-14 UTC
+# Engineering Evidence · TASK-002 · 2026-12-14 UTC
+
+TASK-002 · Linux Python 3.12.14, proposed base c1e96e4. Local `python3 -B scripts/verify_integrity.py` passed four groups. `python3 -B -m unittest discover -s scripts -v` ran 23 tests, OK. `python3 -B scripts/source_parity.py` compared 248 Git paths, 231 identical and 17 documented changes. Founder ZIP passed SHA-256 and CRC. [Archive check](SOURCE_PARITY.md) exited 1 with 199 undocumented changes. All 242 Git hash pairs reproduced. Hosted checks validate the report digest and synthetic cases only. [Documentary review](GATE_A.md) provides no independent engineering evidence.
+
+## Historical TASK-001 snapshot
 
 [Task record](BASELINE_CONTROL.md) · P0-004.03, MON-001.03 · local structural checks only. Approval and independent review pending. [Existing DC screen](evidence/external/DC_LINEAR_ALGEBRA_SCREEN.md) is preliminary evaluation evidence only and was not rerun here.
 

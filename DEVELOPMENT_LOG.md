@@ -35,3 +35,11 @@ All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 
 ## 2026-12-14 UTC · TASK-001 · Codex
 
 Branch task-001-baseline-integrity from fc393bcd89a9d78161583032fc6293067034e83e. Checked main, history and PR #1 (51ef2f6, experiment only). No archive or Start Skill located. Restored FEATURE_REGISTER from EVL-014, refreshed SPEC_AUDIT, added scripts and read-only workflow, updated navigation, session records and weekly risk controls. See [local results and initial failures](ENGINEERING_EVIDENCE.md) and [authority](BASELINE_CONTROL.md). No ADR, product, engine, curriculum or stage change. Draft review pending. Next obtain source and resolve BL-001/002.
+
+## 2026-12-14 UTC · TASK-002 · Codex
+
+Branch task-002-authority-traceability from PR #2 c1e96e4c21805daaa5b9940b5f95a96917e2909d. Added GATE_A, CONFLICTS, AMENDMENTS, SOURCE_PARITY, GIT_HISTORY and standard-library scripts/tests. Updated task, risk, navigation, evidence and session records. Initial checks exposed a malformed checksum constant and wrong checkbox token index, corrected before rerun. [Local results](ENGINEERING_EVIDENCE.md). No original ZIP, installed skill or approval evidence available. Detailed GitHub settings queries denied. BL-001–003 remain open. Next obtain private sources. No settings or product changes.
+
+### TASK-002 follow-up · 2026-12-14 UTC
+
+Founder ZIP subsequently attached. Supersedes the initial availability note. Verified size, SHA-256, CRC and all 242 Git pairs. [Report](SOURCE_PARITY.md) records 27 exact, 16 documented, 199 unresolved and zero missing. Updated scripts, evidence and active records. [Local checks](ENGINEERING_EVIDENCE.md) passed 23 tests. Real archive check intentionally exited 1 on differences. No mhizha SKILL.md matched the requested read-only search. Continue BL-001 skill work separately. Next decide import drift.

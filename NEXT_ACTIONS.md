@@ -1,4 +1,10 @@
-# Next Actions · TASK-001 · 2026-12-14 UTC
+# Next Actions · TASK-002 · 2026-12-14 UTC
+
+1. BL-001 · Decide disposition of the [199 import differences](SOURCE_PARITY.md). Continue the separate mhizha-start provenance search.
+2. BL-002 · Review [36 findings](CONFLICTS.csv) and [55 amendment records](AMENDMENTS.csv), resolve 13 open mappings, name reviewers and confirm authority.
+3. BL-003 · Founder to decide public visibility and controls. Verify resulting protections and collect independent evidence before Gate A consideration.
+
+## Historical TASK-001 snapshot
 
 1. Founder to supply the original v0.17 archive and Mhizha Start Skill with provenance for BL-001. Compare every source blob and document intentional amendments.
 2. DOC-001.02 · reconcile the 55 amendment IDs and later controls with existing criteria, owners, tests and reviewers. Resolve BL-002 before Gate A approval.

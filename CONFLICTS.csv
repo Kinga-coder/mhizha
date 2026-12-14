@@ -1,0 +1,37 @@
+spec,line,kind,overlap,amendments,finding,missing_evidence,historical_references,review
+EVL-001,9,SUPERSEDED,EVL-032,PRA-01,Academy framing superseded at line 284. Use charter environments and DC workshop.,End-to-end workshop walkthrough,252 268,PENDING
+EVL-002,4,STALE,EVL-004,PRA-03 RWF-03,Parent and tracker v0.8 predate working drafts. One graph must drive physical and schematic views.,Port identity round-trip,4 297 314,PENDING
+EVL-003,4,STALE,EVL-034,PRA-10,Parent and tracker v0.8 stale. Preserve section 9 independent review and founder release split.,Named review and approval trail,4 186 202,PENDING
+EVL-004,9,GAP,EVL-006,PRA-02 RWF-03,Typed ports alone do not establish physical representation identity. Share registry with equipment.,Schema migration and terminal mapping fixture,,PENDING
+EVL-005,9,GAP,EVL-011,CAU-02 PRA-10,Residual and tolerance reporting cannot establish authenticity of manipulated conditions.,Independent benchmark and mechanism bounds,,PENDING
+EVL-006,9,OVERLAP,EVL-004,LIT-01 RWF-07,Passport and registry overlap. Reuse model identity and distinguish nominal ratings from measurements.,Asset rights and recognition review,,PENDING
+EVL-007,9,BOUNDARY,EVL-010,LINK-03 CAU-03,Notebook aids and linked cells must respect exam restrictions while preserving provenance.,Restricted aid and state recovery replay,,PENDING
+EVL-008,9,TENSION,EVL-035,BAL-06 PRA-12,10–15 proposed labs are distinct from inventory of 191 drafts. Prioritise Sprint DC then PV.,Prerequisite and duplication audit,,PENDING
+EVL-009,9,BOUNDARY,EVL-031,PRA-06 LINK-04,Contextual hints conflict with protected attempts unless formal policy disables assistance.,Formal attempt with help denied,,PENDING
+EVL-010,9,OVERLAP,EVL-031,SAF-P02 PRA-06,Shared submission and rubric semantics. Competency must exclude unsafe work despite partial credit.,Safety failure and withheld feedback replay,,PENDING
+EVL-011,9,OVERLAP,EVL-034,PRA-10,Validation ladder and founder assurance cover common benchmarks. Keep independent review separate.,Tolerances and signed independent comparison,,PENDING
+EVL-012,82,CONFLICT,EVL-023,MOB-01 MOB-03,Small experiments limit conflicts with core phone workshop. Parent v0.8 stale. Use full touch journey.,Android and iOS wiring observations,4 211 227,PENDING
+EVL-013,4,BOUNDARY,EVL-029,PRA-01,Price hypotheses overlap catalog. Funding proposals do not establish pilot access restrictions.,Founder access and pricing decision,20,PENDING
+EVL-014,763,STALE,EVL-036,RWF-08,247 platform count is historical. Use 295. SIM-001.04 and SIM-002.04 repeat text in distinct scopes. LINK missing from amendment headings.,Crosswalk review and package evidence,698 763,PENDING
+EVL-015,9,GAP,EVL-025,RWF-07,Upload isolation and licensed asset handling overlap. Public source hosting requires separate disclosure review.,Rights register and access review,,PENDING
+EVL-016,9,GAP,EVL-017,PRA-10,Deployment CI and restore objectives exceed integrity-only workflow. Prevent release inference.,Restore drill and release controls,,PENDING
+EVL-017,9,STALE,EVL-002,RWF-08,Proposed monorepo differs from actual key. Follow HK migration review before path changes.,Clean setup and reviewed migration,,PENDING
+EVL-018,9,BOUNDARY,EVL-002,PRA-03,Architecture options repeat system proposals. Preserve decision status pending ADR review.,Recorded technical decision,,PENDING
+EVL-019,9,OVERLAP,EVL-003,SAF-P02,Defect and risk controls overlap. Weekly review cannot defer critical escalation.,Issue escalation and retest record,,PENDING
+EVL-020,9,BOUNDARY,EVL-032,BAL-07,Private founder feedback is separate from representative transfer outcomes. Keep personal notes private.,Consent and anonymised learning record,,PENDING
+EVL-021,9,OVERLAP,EVL-022,MOB-02,Tenant scope and identity intersect on cached resources. Offline access must preserve isolation.,Cross-tenant cache isolation tests,,PENDING
+EVL-022,9,OVERLAP,EVL-029,LINK-03,Role permissions and entitlement grants are distinct. Returning from references must recheck scope.,Revoked role and resume tests,,PENDING
+EVL-023,9,GAP,EVL-012,MOB-01 RWF-06,Keyboard and nonvisual alternatives complement touch. Desktop success cannot cover mobile.,Assistive technology and phone sessions,,PENDING
+EVL-024,9,OVERLAP,EVL-007,LIT-02,Local display must retain SI meaning and symbol identities across translations.,Reviewed unit and terminology examples,,PENDING
+EVL-025,9,BOUNDARY,EVL-006,RWF-07,Realistic equipment does not grant redistribution rights to photos or standards.,Per-asset licence and permission,,PENDING
+EVL-026,9,BOUNDARY,EVL-031,MOB-02 LINK-03,Offline learning does not authorise deferred offline formal exams or answer caches.,Disconnect and reconnect with protected attempt,,PENDING
+EVL-027,9,GAP,EVL-001,MOB-03,Pilot latency budgets and laptop targets lack low-cost mobile evidence.,Named devices and measured latency distributions,,PENDING
+EVL-028,9,OVERLAP,EVL-033,PRA-11,Plugin manifests overlap research execution. Preserve isolation and explicit unit coupling.,Sandbox and coupling reproducibility tests,,PENDING
+EVL-029,4,BOUNDARY,EVL-013,PRA-01,Versioned plan grants must not silently turn hypotheses into approved prices.,Approved entitlement matrix and replay tests,11,PENDING
+EVL-030,9,OVERLAP,EVL-004,LINK-03 RWF-03,Immutable revisions and canonical snapshots share identity. Preserve unsaved state across reference jumps.,Conflict recovery and graph hash comparison,,PENDING
+EVL-031,9,OVERLAP,EVL-010,PRA-06 SAF-P02,Exam scheduling and assessment share versions. Separate practice from protected bank and moderation.,Scoped attempts and moderation audit,,PENDING
+EVL-032,53,CONFLICT,EVL-008,CTX-03 CAU-01 LINK-04,Section 7 lists AC next. Sprint 001 puts PV next. Direct entry does not waive competency prerequisites.,DC causal sequence and prerequisite review,67,PENDING
+EVL-033,9,OVERLAP,EVL-028,PRA-11,Custom model isolation repeats plugin controls. Research pricing requires separate capability gate.,Independent replay of pinned experiment,,PENDING
+EVL-034,5,OVERLAP,EVL-011,PRA-10,Founder-led evidence cannot replace independent specialist review. Reuse benchmark provenance.,Independent reviewer and exact SHA,,PENDING
+EVL-035,5,STALE,EVL-008,PRA-12 CTX-05,Planning catalogue and expanded drafts describe different maturity levels. Neither proves competence.,191 contextual audits and reviewed answer keys,,PENDING
+EVL-036,5,GAP,EVL-014,RWF-08,Automated event reporting remains absent. CTRL-01 requires authority decision before treating register as sole source.,Event replay stale-state and recovery tests,,PENDING

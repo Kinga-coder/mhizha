@@ -1,4 +1,8 @@
-# Handover · TASK-001 · 2026-12-14 UTC
+# Handover · TASK-002 · 2026-12-14 UTC
+
+Branch task-002-authority-traceability based on PR #2 c1e96e4, Linux and Python 3.12.14. Use the [script instructions](scripts/README.md) and [next actions](NEXT_ACTIONS.md). Keep PRs separate and the founder inputs outside the public repository. The ZIP matched the founder checksum. Review 199 undocumented import changes. The startup skill remains unavailable. This manual record supersedes earlier snapshots for TASK-002.
+
+## Historical TASK-001 snapshot
 
 Codex on Linux, Python 3.12.14, branch task-001-baseline-integrity from main fc393bc. See [commands](scripts/README.md), [results](ENGINEERING_EVIDENCE.md), [blockers](KNOWN_ISSUES.md) and [next three actions](NEXT_ACTIONS.md). No build or production dependency. Review branch changes before use. PR #1 remains separate. No acceptance or merge.
 

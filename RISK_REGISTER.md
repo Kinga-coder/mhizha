@@ -19,3 +19,7 @@ Initial qualitative ratings; residual exposure and control effectiveness unverif
 | R14 | Key-person dependency | High | Handover and reproducible environments | Unknown | Unassigned |
 
 Weekly independent review: compare commits, PRs, issues, tests, tracker, evidence and prior report. Record changes, control evidence, residual rating/trend, mitigation, owner, due date, blockers and next three actions. Critical unresolved safety/security/engineering failures block dependent releases. Escalate scope and cost deviations for founder decision. No evidence means unverified. AI review does not replace independent qualified review. Link each corrective task to existing tracker IDs after reconciliation. No measured budget or acceptance claimed.
+
+## TASK-002 · 2026-12-14 UTC
+
+R01/R08/R14 · Archive integrity verified. Resolve import drift, obtain private skill source and resolve 13 mapping decisions before Gate A. R06/R10 · Documentary review cannot verify safety instruction, supervision or specialist sign-off. R12 · Public distribution and branch safeguards require founder review before publishing sensitive content. Keep raw sources private. [Review scope](GATE_A.md). Owners unassigned and residual exposure unknown. Escalate critical issues immediately.

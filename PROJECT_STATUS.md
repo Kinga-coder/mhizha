@@ -1,4 +1,8 @@
-# Project Status · TASK-001 · 2026-12-14 UTC
+# Project Status · TASK-002 · 2026-12-14 UTC
+
+Manual S01 snapshot against PR #2 c1e96e4. [Gate A blocked](GATE_A.md). All 36 drafts have documentary findings. The 55 amendments have 42 candidate links at requirement level and 13 open mapping decisions. No new acceptance, live synchronization or stage change. [Archive comparison](SOURCE_PARITY.md) covers 242 files, with 199 unresolved changes.
+
+## Historical TASK-001 snapshot
 
 S01 in progress. Gate A blocked by source parity, amendment mapping and approval. EVL-014 v0.11 governs the 74-package checklist. [Verification record](ENGINEERING_EVIDENCE.md) distinguishes structural checks from acceptance. No stage accepted. Workflow configured on the task branch, hosted execution unconfirmed. Weekly independent risk reviews with immediate critical escalation.
 
