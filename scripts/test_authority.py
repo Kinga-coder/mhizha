@@ -99,6 +99,10 @@ class ArchiveTests(unittest.TestCase):
 
     def test_export_equivalence(self):
         raw = (ROOT / "CURRICULUM_REGISTER.csv").read_bytes()
-        source = b"\n".join(line.split(b",", 1)[1] for line in raw.splitlines()[2:])
+        source = raw
+        records = [b"index," + raw.splitlines()[0]]
+        records.extend(str(i).encode() + b"," + line
+                       for i, line in enumerate(raw.splitlines()[1:]))
+        raw = b"wrapper\nheader\n" + b"\n".join(records)
         self.assertTrue(match_catalogue(source, raw))
         self.assertFalse(match_catalogue(source, raw.replace(b"MAT-01", b"MAT-00", 1)))

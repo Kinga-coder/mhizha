@@ -1,0 +1,37 @@
+spec,path,finding_line,disposition,dependencies,review
+EVL-001,EVL-001_Master_Specification.md,9,Use charter mission and DC release test over line 9. Treat platform breadth as roadmap only.,EVL-032 PRA-01,PENDING
+EVL-002,EVL-002_System_Architecture.md,4,Use current EVL-001 and EVL-014 revisions plus PRA-03. One graph owns physical and schematic connections. ADRs remain proposed.,EVL-004 PRA-03 RWF-03,PENDING
+EVL-003,EVL-003_Development_Constitution.md,4,Retain independent approval and release separation. Apply CTRL session rules and current parent versions instead of v0.8 pointers.,EVL-034 PRA-10,PENDING
+EVL-004,EVL-004_Engineering_data_and_component_models.md,9,Core registry owns immutable identities and units. EVL-006 consumes those IDs without an alternate registry.,EVL-006 PRA-02 RWF-03,PENDING
+EVL-005,EVL-005_Mathematical_solvers_and_numerical_methods.md,9,Use typed solver results only inside the declared envelope. Require causal intervention and assurance evidence under 011 and 034.,EVL-011 CAU-02 PRA-10,PENDING
+EVL-006,EVL-006_Equipment_modelling_and_libraries.md,9,"Passport inherits 004 identity. Require rights and recognisable nameplate, terminal and symbol evidence before asset use.",EVL-004 LIT-01 RWF-07,PENDING
+EVL-007,EVL-007_Engineering_calculation_notebook.md,9,Keep notebook work distinct from solver truth. Formal policy restricts aids across return links.,EVL-010 LINK-03 CAU-03,PENDING
+EVL-008,EVL-008_Curriculum_and_knowledge_architecture.md,9,Retain 191 draft IDs. The 10–15 lab suggestion gives no release authority. Prioritise DC then PV and enforce prerequisites.,EVL-035 BAL-06 PRA-12,PENDING
+EVL-009,EVL-009_AI_tutor_and_engineering_intelligence.md,9,Limit tutor to authorised context and deterministic numerical tools. Formal restrictions win over hint availability.,EVL-031 PRA-06 LINK-04,PENDING
+EVL-010,EVL-010_Assessment_and_certification.md,9,Use one versioned submission and rubric contract with 031. Safety veto outranks scoring and certification.,EVL-031 SAF-P02 PRA-06,PENDING
+EVL-011,EVL-011_Engineering_testing_and_validation.md,9,Use one numerical reference dossier per model revision. Apply 034 separation of authors and reviewers.,EVL-034 PRA-10,PENDING
+EVL-012,EVL-012_UI_UX_Design_System.md,82,"Supersede line 82 phone restriction with MOB-01–03. Full core workshop, touch, keyboard and accessible alternatives are mandatory.",EVL-023 MOB-01 MOB-03,PENDING
+EVL-013,EVL-013_Commercial_Strategy.md,4,Retain free pilot first. Treat price hypotheses as research pending founder decision. No grants inferred.,EVL-029 PRA-01,PENDING
+EVL-014,EVL-014_Implementation_Tracker.md,763,Use 74 packages and 295 original rows. Historical 247 and 289 totals have no current effect. Use the Task 003 matrix for all amendments including LINK.,EVL-036 RWF-08,PENDING
+EVL-015,EVL-015_Security_architecture.md,9,Keep uploads isolated and require a separate public disclosure and rights check under 025.,EVL-025 RWF-07,PENDING
+EVL-016,EVL-016_Deployment_and_operations.md,9,Integrity CI conveys no deployment authority. Require restore drill and reviewed rollback before release.,EVL-017 PRA-10,PENDING
+EVL-017,EVL-017_Developer_handbook.md,9,Use actual repository key paths. Migrate proposed monorepo only via HK-02.,EVL-002 RWF-08,PENDING
+EVL-018,EVL-018_Architecture_decision_register.md,9,Record proposals as pending. Only reviewed decisions can bind implementation under P0-002.,EVL-002 PRA-03,PENDING
+EVL-019,EVL-019_Defects_debt_and_risks.md,9,Use R01–14 for current exposure and link defect IDs. Critical issues escalate immediately between weekly independent reviews.,EVL-003 SAF-P02,PENDING
+EVL-020,EVL-020_Founder_learning_and_feedback_journal.md,9,Keep founder notes private and separate from anonymised learner transfer evidence.,EVL-032 BAL-07,PENDING
+EVL-021,EVL-021_Multi_tenancy_architecture.md,9,Scope offline caches and exports by tenant. Deny implicit administrative access.,EVL-022 MOB-02,PENDING
+EVL-022,EVL-022_Identity_and_access_management.md,9,Require both scoped role and capability. Clear tenant state and recheck grants on resume.,EVL-029 LINK-03,PENDING
+EVL-023,EVL-023_Accessibility.md,9,Keep keyboard and nonvisual equivalents alongside mandatory phone interactions. Measure both.,EVL-012 MOB-01 RWF-06,PENDING
+EVL-024,EVL-024_Internationalisation_and_localisation.md,9,Store canonical SI and UTC. Localise display and terminology without changing equation identity.,EVL-007 LIT-02,PENDING
+EVL-025,EVL-025_Data_ownership_privacy_and_IP.md,9,Require asset-specific permission before inclusion. Recognisability never waives licence or privacy controls.,EVL-006 RWF-07,PENDING
+EVL-026,EVL-026_Offline_operation_and_synchronisation.md,9,Permit only eligible offline content. Keep protected answers out of cache and formal offline exams deferred.,EVL-031 MOB-02 LINK-03,PENDING
+EVL-027,EVL-027_Performance_scalability_and_resources.md,9,Treat pilot budgets as hypotheses. Measure low-cost phone performance separately from laptop performance.,EVL-001 MOB-03,PENDING
+EVL-028,EVL-028_Extensibility_and_plugin_architecture.md,9,"Use a shared versioned manifest with 033 and enforce isolation, unit and clock contracts.",EVL-033 PRA-11,PENDING
+EVL-029,EVL-029_Entitlements.md,4,Version grants separately from roles. No paid activation from 013 pricing hypotheses.,EVL-013 PRA-01,PENDING
+EVL-030,EVL-030_Collaboration_and_project_versioning.md,9,"Bind saves, reference returns and submissions to immutable graph revisions. Preserve conflicts for recovery.",EVL-004 LINK-03 RWF-03,PENDING
+EVL-031,EVL-031_Institutional_assessment_and_examinations.md,9,Use 010 rubric semantics and restrict scheduling and moderation to scoped roles. Keep protected banks separate from practice.,EVL-010 PRA-06 SAF-P02,PENDING
+EVL-032,EVL-032_Learning_Experience.md,53,Replace section 7 sequence with DC then PV. Retain AC and technical prerequisites. Direct entry cannot bypass safety or competence checks.,EVL-008 CTX-03 CAU-01 LINK-04,PENDING
+EVL-033,EVL-033_Scientific_research_and_computational_engineering.md,9,Pin shared model and plugin versions for replay. No commercial capability claims without independent validation.,EVL-028 PRA-11,PENDING
+EVL-034,EVL-034_Engineering_assurance_without_team.md,5,Apply independent specialist review to the same 011 evidence. Founder or AI checks cannot substitute.,EVL-011 PRA-10,PENDING
+EVL-035,EVL-035_Curriculum_production.md,5,"Treat catalogue, authored draft, reviewed content and demonstrated competence as distinct. Require contextual audits before expansion.",EVL-008 PRA-12 CTX-05,PENDING
+EVL-036,EVL-036_Live_project_control_and_handover.md,5,Propose REQUIREMENTS.json as single index under CTRL-01. Keep event reporting explicitly manual until tested. Do not infer acceptance from a merge.,EVL-014 RWF-08,PENDING

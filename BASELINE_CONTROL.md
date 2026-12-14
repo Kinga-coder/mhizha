@@ -1,4 +1,6 @@
 # Controlling baseline v0.26
+
+TASK-003 · [Current resolution](AUTHORITY.md) retains all 55 explicit amendments. Treat 52 below as a historical counting discrepancy. Use the [new machine index](REQUIREMENTS.json) as a proposal pending founder confirmation. Historic inventories and comparison ledgers remain evidence.
 Mission and first release: PRACTICAL_ENGINEERING_CHARTER.md (PRA-01–12). Literacy/mobile/context: ENGINEERING_LITERACY_MOBILE.md (LIT-01–04, MOB-01–03, CTX-01–05). Tools/safety: TOOLS_WORKMANSHIP_SAFETY.md (TLS-01–02, SAF-P01–05). Causality: EVL-032 (CAU-01–04). Fidelity: REAL_WORLD_FIDELITY.md (RWF-01–08). Balance and links: CURRICULUM_BALANCE.md (BAL-01–07, LINK-01–05). These 52 requirements control conflicting older text; preserve original IDs and historical documents. This index is not a completed reconciliation. Existing 74 packages/295 criteria unchanged pending mapping. Every requirement needs tracker owner, acceptance test, evidence and review. First release DC workshop, then PV. No live plant control or licensing claim.
 
 ## v0.27 — Repository housekeeping
@@ -17,3 +19,7 @@ The v0.26 statement of 52 above is historical. The v0.18–25 ranges sum to 12 +
 ## TASK-002 · S01 · 2026-12-14 UTC
 
 Priority 1, Codex documentary review on task-002-authority-traceability based on c1e96e4. DOC-001.02 and MON-001.01/.03 verification pending. [Conflict register](CONFLICTS.csv) and [amendment tracker](AMENDMENTS.csv) supplement EVL-014 without altering criteria. Retain all 55 explicit IDs. Founder decisions and independent review outstanding. Original archive compared across 242 files. Require disposition of 199 import discrepancies, resolved mappings, assigned owners and documented approval under Sprint 001. See [open findings](GATE_A.md), [evidence](ENGINEERING_EVIDENCE.md) and [next steps](NEXT_ACTIONS.md). BL-001–003 open.
+
+## TASK-003 · S01 · 2026-12-14 UTC
+
+Priority 1. Implementation by Codex, owner and independent reviewer unassigned. Branch task-003-baseline-closure from PR #3 b8d9277. DOC-001.01–04, MON-001.01/.03, P0-004.02–04 and MON-002.02. Depends on frozen Task 002 findings and founder archive. Verification pending human decision. Require exact N1/C1 dispositions, all source links, regression rejection and documented approval. See [actual checks](ENGINEERING_EVIDENCE.md), [BL-001–003](KNOWN_ISSUES.md) and [next actions](NEXT_ACTIONS.md).

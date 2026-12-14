@@ -1,4 +1,6 @@
 # v0.28 — Live development control
+
+TASK-003 · CTRL-01 proposed single entry point is [REQUIREMENTS.json](REQUIREMENTS.json). The original register remains its referenced evidence store. [Decision rules](AUTHORITY.md) apply. Existing manual snapshots remain dated evidence. No automation grants acceptance.
 CTRL-01: EVL-014 and FEATURE_REGISTER are existing master tracker sources; reconcile them before choosing a single machine-readable authority. NEXT_ACTIONS is active to-do; PROJECT_STATUS is current summary; ENGINEERING_EVIDENCE is verification register; HANDOVER is session handover. ROADMAP.md provides stage gates. Do not duplicate authoritative status.
 CTRL-02: Each task has stable ID, requirement IDs, owner, priority, dependencies, status, acceptance criteria, PR/commit, evidence, blockers, next action and last update. States: planned, ready, in progress, blocked, implemented, verification pending, failed verification, accepted. Implementation is not acceptance.
 CTRL-03: Every work session starts by reading key, status, next actions, roadmap and handover; ends by updating affected tracker, evidence, defects, next actions and handover in same reviewed change. Record unsuccessful attempts and unresolved issues.

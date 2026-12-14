@@ -1,4 +1,6 @@
 # Sprint 001 — controlled execution
+
+TASK-003 update · See [current Gate A report](GATE_A.md) for source and mapping decisions. Earlier blockers below are a historical snapshot. Preserve the gate sequence.
 Baseline v0.26. Owner: founder; implementation/review owners unassigned. No release authorization.
 
 Order: (1) reconcile source integrity and 36 specs; (2) audit curriculum using inventory; (3) review reference lesson DC-03; (4) approve equipment contract and stack; (5) implement DC workshop on branch with CI; (6) independent engineering and learner tests; (7) PV slice. Do not bulk rewrite before reference pilot.

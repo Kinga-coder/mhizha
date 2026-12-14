@@ -1,3 +1,11 @@
+# Handover · TASK-003 · 2026-12-14 UTC
+
+Codex · Linux, Python 3.12.14 · task-003-baseline-closure based on PR #3 at b8d9277. [Reproduction](scripts/README.md) and [observed results](ENGINEERING_EVIDENCE.md). Use [current authority](AUTHORITY.md) first. The archive command recreates historical findings and intentionally exits 1. The closure verifier checks current dispositions. No merge, deployment, access change or system skill installation. [Open issues](KNOWN_ISSUES.md) and [next actions](NEXT_ACTIONS.md). PR #4 remains separate. Its EVL-012 update needs explicit reconciliation against N1 when combined.
+
+## Historical material through TASK-002
+
+Earlier decision states are retained for provenance. The TASK-003 section above describes the current proposal.
+
 # Handover · TASK-002 · 2026-12-14 UTC
 
 Branch task-002-authority-traceability based on PR #2 c1e96e4, Linux and Python 3.12.14. Use the [script instructions](scripts/README.md) and [next actions](NEXT_ACTIONS.md). Keep PRs separate and the founder inputs outside the public repository. The ZIP matched the founder checksum. Review 199 undocumented import changes. The startup skill remains unavailable. This manual record supersedes earlier snapshots for TASK-002.

@@ -1,3 +1,23 @@
+# Gate A decision report · TASK-003 · 2026-12-14 UTC
+
+**Ready for formal review. Gate A remains open and dependent implementation is blocked.** S01 · PR #3 base b8d9277d1d000a0099fcc0d4ab5f9fb278bc4c5f. No release, engineering validation, task promotion or merger is implied.
+
+| Decision item | Technical result | Decision still required |
+|---|---|---|
+| Import normalisation | [198 single-LF proofs and one exact CSV restoration](SOURCE_CLOSURE.md) | Confirm the tightly scoped LF disposition and restored catalogue |
+| Amendment count | Ten ranges enumerate 55 unique IDs. No exclusions support the historical 52. | Record 55 as the corrected controlling total |
+| Original scope | All 295 original objects retained, zero accepted. 42 partial links reviewed, 13 new partial mappings proposed. | Ratify the [single machine entry point](REQUIREMENTS.json), review supplemental tests and assign accountable owners |
+| Document authority | [36 dispositions](SPEC_AUTHORITY.csv) cover every prior finding. Full mobile workshop supersedes restricted phone use. DC then PV preserves AC and prerequisites. | Confirm precedence and obtain independent subject review where required |
+| Operational readiness | [Security recommendations](SECURITY_READINESS.md), [new skill](skills/README.md) and [three scoped assignments](ASSIGNMENTS.md) prepared | Decide visibility and controls separately. Verify skill activation if installed. No permissions or architecture approved |
+
+The six founder proposals are applied to this draft for review. They do not constitute a signed gate decision. No amendment is deleted or satisfied by a partial link. Each proposed supplement remains outside the denominator. Governance and risk checks are tracked separately. See [evidence](ENGINEERING_EVIDENCE.md) and [authority rules](AUTHORITY.md).
+
+**Decision record to complete after review.** Record exact reviewed SHA, founder, date, reviewer roles and independence, source and mapping decisions, objections, residual risks, next authorised scope and explicit outcome (hold, return for changes or approve). All fields currently pending. A reviewer must inspect semantic coverage, not just CI. Reopen if material changes follow. Complete S02 and Gate B, Phase 0 and stack approvals as applicable before production. Security and startup work do not replace the Sprint 001 source and mapping gate.
+
+## Historical material through TASK-002
+
+Earlier decision states are retained for provenance. The TASK-003 section above describes the current proposal.
+
 # Gate A review · TASK-002 · 2026-12-14 UTC
 
 **Blocked under Sprint 001.** Proposed baseline PR #2 at c1e96e4. DOC-001.01–04, MON-001.01/.03, P0-004.02–03 and HK-01–06. Codex performed a documentary review. Accountable owners and independent reviewers remain unassigned. No stage transition.

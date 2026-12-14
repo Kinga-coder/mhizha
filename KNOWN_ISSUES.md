@@ -1,3 +1,14 @@
+# Known Issues · TASK-003 · 2026-12-14 UTC
+
+- BL-001 · All 199 import dispositions verified under the proposed policy, pending founder confirmation. Original Start Skill unrecovered. New v1.0 tested in isolation, runtime activation unverified.
+- BL-002 · 36 documentary dispositions and 55 mapping proposals complete. Semantic review, assignment, supplemental scope and single authority adoption pending. The 191 content audits and DC-03 reference review remain separate.
+- BL-003 · Private plan, independent reviewer access and enforceable controls unconfirmed. No administrative changes. See [security readiness](SECURITY_READINESS.md).
+- Integration · PR #4 is a sibling of this change. Retain the founder artwork and review its EVL-012 delta before updating closure evidence. Do not relax all 198 LF checks.
+
+## Historical material through TASK-002
+
+Earlier decision states are retained for provenance. The TASK-003 section above describes the current proposal.
+
 # Known Issues · TASK-002 · 2026-12-14 UTC
 
 BL-001 open · archive verified, 199 undocumented import differences pending disposition. BL-001 skill item separate, no source or installed version found. BL-002 open · documentary audit completed, 55 source IDs retained, 13 unmapped and 42 candidate relationships pending decision. BL-003 open · Task 001 hosted CI succeeded at c1e96e4. Public distribution and access safeguards require founder review. See [risk findings](GATE_A.md).

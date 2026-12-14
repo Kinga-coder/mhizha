@@ -1,3 +1,16 @@
+# Engineering Evidence · TASK-003 · 2026-12-14 UTC
+
+TASK-003 against b8d9277 · Linux Python 3.12.14 · documentary and structural work only. [Source closure](SOURCE_CLOSURE.md), [mapping decisions](AUTHORITY.md), [security limits](SECURITY_READINESS.md).
+
+- `python3 -B scripts/source_parity.py "$PRIVATE_ZIP"` read 242 CRC-checked entries with matching SHA-256. Exit 1 reproduced the expected historical 199 changes. CSV output matched the preserved report via cmp. Direct ZIP comparisons verified each of 198 files plus a single final LF and all 191 catalogue records before restoring bytes.
+- `python3 -B scripts/verify_integrity.py` passed six groups, including both N1/C1 dispositions and all 55 proposals, 32 controls and 36 specification decisions. `python3 -B -m unittest discover -s scripts -v` ran 30 tests, OK. Negative cases include extra LF, changed text, altered CSV, false reviewer, broken control and modified skill.
+- [Skill installation instructions](skills/README.md) tested with temporary CODEX_HOME. cmp passed and version 1.0 was printed. A second attempt refused the existing destination. Source SHA-256 b8b0e38ec46faba939d97abf0bdcf4bf064d55c9c6677e10886f8e101a41382c. No runtime discovery test.
+- No independent human verification, revised gate status or implementation evidence. Check hosted CI against the actual PR head separately.
+
+## Historical material through TASK-002
+
+Earlier decision states are retained for provenance. The TASK-003 section above describes the current proposal.
+
 # Engineering Evidence · TASK-002 · 2026-12-14 UTC
 
 TASK-002 · Linux Python 3.12.14, proposed base c1e96e4. Local `python3 -B scripts/verify_integrity.py` passed four groups. `python3 -B -m unittest discover -s scripts -v` ran 23 tests, OK. `python3 -B scripts/source_parity.py` compared 248 Git paths, 231 identical and 17 documented changes. Founder ZIP passed SHA-256 and CRC. [Archive check](SOURCE_PARITY.md) exited 1 with 199 undocumented changes. All 242 Git hash pairs reproduced. Hosted checks validate the report digest and synthetic cases only. [Documentary review](GATE_A.md) provides no independent engineering evidence.

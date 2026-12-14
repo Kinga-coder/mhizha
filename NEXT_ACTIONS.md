@@ -1,3 +1,13 @@
+# Next Actions · TASK-003 · 2026-12-14 UTC
+
+1. Founder and independent reviewers to examine the [Gate A decision record](GATE_A.md), confirm import treatment, 55 IDs and precedence, review the proposed matrix and name owners. Keep the original denominator.
+2. Founder to verify private-plan eligibility, invite qualified reviewers if approved and authorise specific [protection measures](SECURITY_READINESS.md). Confirm installation policy for the [new skill](skills/README.md).
+3. After an explicit decision, continue required S02 and Gate B work and authorise only the eligible [TASK-004 scope](ASSIGNMENTS.md). Resolve ADR, contract and Phase 0 prerequisites before dependent implementation.
+
+## Historical material through TASK-002
+
+Earlier decision states are retained for provenance. The TASK-003 section above describes the current proposal.
+
 # Next Actions · TASK-002 · 2026-12-14 UTC
 
 1. BL-001 · Decide disposition of the [199 import differences](SOURCE_PARITY.md). Continue the separate mhizha-start provenance search.
