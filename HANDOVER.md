@@ -1,6 +1,6 @@
 # Handover · TASK-002 · 2026-12-14 UTC
 
-Branch task-002-authority-traceability based on PR #2 c1e96e4, Linux and Python 3.12.14. Use the [script instructions](scripts/README.md) and [next actions](NEXT_ACTIONS.md). Keep PRs separate and the founder inputs outside the public repository. The ZIP and startup skill remain unavailable. This manual record supersedes earlier snapshots for TASK-002.
+Branch task-002-authority-traceability based on PR #2 c1e96e4, Linux and Python 3.12.14. Use the [script instructions](scripts/README.md) and [next actions](NEXT_ACTIONS.md). Keep PRs separate and the founder inputs outside the public repository. The ZIP matched the founder checksum. Review 199 undocumented import changes. The startup skill remains unavailable. This manual record supersedes earlier snapshots for TASK-002.
 
 ## Historical TASK-001 snapshot
 

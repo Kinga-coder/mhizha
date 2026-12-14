@@ -22,4 +22,4 @@ Weekly independent review: compare commits, PRs, issues, tests, tracker, evidenc
 
 ## TASK-002 · 2026-12-14 UTC
 
-R01/R08/R14 · Archive and skill absent. Preserve Git history, obtain private source and resolve 13 mapping decisions before Gate A. R06/R10 · Documentary review cannot verify safety instruction, supervision or specialist sign-off. R12 · Public distribution and branch safeguards require founder review before publishing sensitive content. Keep raw sources private. [Review scope](GATE_A.md). Owners unassigned and residual exposure unknown. Escalate critical issues immediately.
+R01/R08/R14 · Archive integrity verified. Resolve import drift, obtain private skill source and resolve 13 mapping decisions before Gate A. R06/R10 · Documentary review cannot verify safety instruction, supervision or specialist sign-off. R12 · Public distribution and branch safeguards require founder review before publishing sensitive content. Keep raw sources private. [Review scope](GATE_A.md). Owners unassigned and residual exposure unknown. Escalate critical issues immediately.

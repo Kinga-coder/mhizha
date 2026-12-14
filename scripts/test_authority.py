@@ -6,7 +6,7 @@ from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 
 from authority import authority
-from source_parity import ROOT, blob, compare, read_archive
+from source_parity import ROOT, blob, compare, read_archive, analyse, match_catalogue, match_register
 
 
 class AuthorityTests(unittest.TestCase):
@@ -27,6 +27,7 @@ class AuthorityTests(unittest.TestCase):
             ("CONFLICTS.csv", "EVL-002,4,", "EVL-001,4,", "audit reference"),
             ("CONFLICTS.csv", "PENDING", "ACCEPTED", "review"),
             ("GIT_HISTORY.csv", "AGENTS.md", "OTHER.md", "ledger"),
+            ("ARCHIVE_PARITY.csv", "unexplained change", "unchanged", "archive report"),
             ("PRACTICAL_ENGINEERING_CHARTER.md", "Five integrated", "Six integrated", "stale"),
         ]
         with tempfile.TemporaryDirectory() as folder:
@@ -80,3 +81,24 @@ class ArchiveTests(unittest.TestCase):
                        {"b": ("2", "9"), "c": ("0", "8")})
         self.assertEqual([row[-1] for row in rows], [
             "unchanged", "documented amendment", "unexplained change", "missing file"])
+
+    def test_wrong_founder_archive(self):
+        with self.assertRaisesRegex(ValueError, "checksum"):
+            list(analyse(self.fixture(), {}, {}, {}))
+
+    def test_register_equivalence(self):
+        import json
+        raw = (ROOT / "FEATURE_REGISTER.json").read_bytes()
+        data = json.loads(raw)
+        data["criteria"].reverse()
+        self.assertTrue(match_register(raw, json.dumps(data)))
+        data["criteria"][0]["reviewer"] = "unsupported"
+        self.assertFalse(match_register(raw, json.dumps(data)))
+        data["criteria"][0] = data["criteria"][1]
+        self.assertFalse(match_register(raw, json.dumps(data)))
+
+    def test_export_equivalence(self):
+        raw = (ROOT / "CURRICULUM_REGISTER.csv").read_bytes()
+        source = b"\n".join(line.split(b",", 1)[1] for line in raw.splitlines()[2:])
+        self.assertTrue(match_catalogue(source, raw))
+        self.assertFalse(match_catalogue(source, raw.replace(b"MAT-01", b"MAT-00", 1)))

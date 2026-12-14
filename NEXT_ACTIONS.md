@@ -1,6 +1,6 @@
 # Next Actions · TASK-002 · 2026-12-14 UTC
 
-1. BL-001 · Obtain the private original ZIP and mhizha-start source and installation. Run the [comparison](SOURCE_PARITY.md) and resolve discrepancies.
+1. BL-001 · Decide disposition of the [199 import differences](SOURCE_PARITY.md). Continue the separate mhizha-start provenance search.
 2. BL-002 · Review [36 findings](CONFLICTS.csv) and [55 amendment records](AMENDMENTS.csv), resolve 13 open mappings, name reviewers and confirm authority.
 3. BL-003 · Founder to decide public visibility and controls. Verify resulting protections and collect independent evidence before Gate A consideration.
 

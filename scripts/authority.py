@@ -4,6 +4,7 @@ import hashlib
 import re
 
 HISTORY_SHA256 = "cd60b4c66b09c598a6787ec0540b6d8d95b31e7c65aeda52c6bfe33af2650353"
+ARCHIVE_REPORT_SHA256 = "2b32392dd3891a2b54b27ca29d4b49e3f94b01f0a40cd956876f93e12c398176"
 
 
 def check(ok, detail):
@@ -19,6 +20,8 @@ def records(root, name):
 
 
 def authority(root):
+    check(hashlib.sha256((root / "ARCHIVE_PARITY.csv").read_bytes()).hexdigest()
+          == ARCHIVE_REPORT_SHA256, "archive report changed")
     check(hashlib.sha256((root / "GIT_HISTORY.csv").read_bytes()).hexdigest()
           == HISTORY_SHA256, "historical blob ledger changed")
     files = ["PRACTICAL_ENGINEERING_CHARTER.md", "ENGINEERING_LITERACY_MOBILE.md",
@@ -77,4 +80,4 @@ def authority(root):
               and row["amendments"].split() and set(row["amendments"].split()) <= seen,
               f"{key} invalid finding, amendment or review")
     check(len(audited) == 36, "incomplete specification audit")
-    return "36 conflict records, 55 pending amendment records and historical ledger"
+    return "36 conflict records, 55 pending amendment records and pinned Git and archive reports"

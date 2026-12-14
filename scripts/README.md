@@ -11,6 +11,6 @@ The separate v0.32 evaluation script evaluate_dc_linear_algebra.py requires NumP
 
 ## TASK-002 · review pending · owner unassigned
 
-- [authority.py](authority.py) runs inside verify_integrity.py. It checks [matrix](../AMENDMENTS.csv) source hashes, EVL-014 package membership, pending attribution, [conflict rows](../CONFLICTS.csv), selected historical references and the frozen Git ledger checksum. Semantic relevance requires human review. Inspect failed rows against source before revising checks.
+- [authority.py](authority.py) runs inside verify_integrity.py. It checks [matrix](../AMENDMENTS.csv) source hashes, EVL-014 package membership, pending attribution, [conflict rows](../CONFLICTS.csv), selected historical references and the frozen Git and archive report checksums. Semantic relevance requires human review. Inspect failed rows against source before revising checks.
 - [source_parity.py](source_parity.py) needs Git history and optionally a private ZIP. See [inputs, output and failure handling](../SOURCE_PARITY.md). No writes. Archive comparison stays outside CI.
 - [test_authority.py](test_authority.py) runs via the unittest command above. It mutates temporary copies and generates synthetic ZIPs in memory. No founder file required. All three additions use only the Python standard library.
