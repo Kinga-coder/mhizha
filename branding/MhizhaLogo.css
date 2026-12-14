@@ -1,0 +1,6 @@
+/* Design specimen only. The white plate supplies clear space. */
+.mhizha-logo {min-width:0;display:block;width:min(100%,var(--logo-width,192px))}
+.mhizha-logo img {min-width:0;display:block;width:100%;height:auto}
+.mhizha-plate {box-sizing:border-box;min-width:0;padding:24px;background:white;max-width:100%;width:240px;display:grid;justify-items:center}
+.mhizha-plate.compact {width:144px}
+.mhizha-plate.compact .mhizha-logo {--logo-width:96px}

@@ -229,3 +229,6 @@ All 33 controlled documents are drafted; approval and implementation remain sepa
 
 ## v0.10 curriculum and standards integration
 The 191 module IDs are retained. See CURRICULUM_REGISTER.csv, curriculum/ and STANDARDS_REGISTER.md. Each module has a topic-specific starter explanation and investigation, not a complete reviewed lesson. Standards application is a distinct acceptance gate: edition, jurisdiction, scope, authorised source, evidence and conclusion must be recorded. No unsupported compliance claim. Track authored, expanded, source reviewed, engineering verified, implemented, learner tested and accepted separately.
+## BRAND-001 · Official Mhizha identity · 2026-12-14 UTC
+
+The founder has approved the Mhizha artwork. This supersedes the historical “No final logo” statement above. Use the [central register](branding/README.md) and [MhizhaLogo contract and placement matrix](BRAND_GUIDELINES.md) across public, authentication, workspace, mobile, loading, document and icon surfaces. Tenant artwork is additive and cannot override the core identity. Existing semantic colour and accessibility requirements remain. DES-001/002 implementation and review gates still apply.

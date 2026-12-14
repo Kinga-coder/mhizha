@@ -1,5 +1,13 @@
 # Engineering Evidence · TASK-002 · 2026-12-14 UTC
 
+## BRAND-001 · 2026-12-14 UTC
+
+[Desktop specimen](evidence/brand/proof-1024.png) · [Mobile specimen](evidence/brand/proof-390.png) · [Source register](branding/README.md)
+
+Chromium 156.0.8078.79 on Linux via loopback after local file navigation was blocked. At 320, 390, 768, 1024 and 1440 CSS px the two images decoded at 879 × 996 and rendered at 192 × 218 and 96 × 109 with less than one pixel of rounding. Both exposed the image role with name Mhizha. Initial 320 px test with 200% root font overflowed. After correcting layout, scroll width equalled viewport width at 320 px with enlarged text. Light and dark placements preserved the full mark. Visible reference agrees in composition, including lettering and underline. No pixel comparison without original PNG bytes. No device, screen reader, print, icon or application validation claimed.
+
+Local Python checks passed four integrity groups and 25 unit tests. Independent review pending.
+
 TASK-002 · Linux Python 3.12.14, proposed base c1e96e4. Local `python3 -B scripts/verify_integrity.py` passed four groups. `python3 -B -m unittest discover -s scripts -v` ran 23 tests, OK. `python3 -B scripts/source_parity.py` compared 248 Git paths, 231 identical and 17 documented changes. Founder ZIP passed SHA-256 and CRC. [Archive check](SOURCE_PARITY.md) exited 1 with 199 undocumented changes. All 242 Git hash pairs reproduced. Hosted checks validate the report digest and synthetic cases only. [Documentary review](GATE_A.md) provides no independent engineering evidence.
 
 ## Historical TASK-001 snapshot

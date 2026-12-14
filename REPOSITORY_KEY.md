@@ -1,5 +1,7 @@
 # Mhizha repository key — Task 001
 
+BRAND-001 · [Brand guidelines](BRAND_GUIDELINES.md) · [asset register](branding/README.md) · [official SVG](branding/Mhizha-logo.svg) · [design proof](branding/specimen.html) · [EVL-012](EVL-012_UI_UX_Design_System.md)
+
 TASK-002 · [Gate A](GATE_A.md) · [conflicts](CONFLICTS.csv) · [amendment matrix](AMENDMENTS.csv) · [source parity](SOURCE_PARITY.md) · [242 blob pairs](ARCHIVE_PARITY.csv) · [historical Git blobs](GIT_HISTORY.csv) · [script index](scripts/README.md). All pending review at the PR #2 baseline.
 Start here for navigation. Current paths below are actual repository paths; target folders are proposed, not yet migrated.
 

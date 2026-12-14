@@ -43,3 +43,7 @@ Branch task-002-authority-traceability from PR #2 c1e96e4c21805daaa5b9940b5f95a9
 ### TASK-002 follow-up · 2026-12-14 UTC
 
 Founder ZIP subsequently attached. Supersedes the initial availability note. Verified size, SHA-256, CRC and all 242 Git pairs. [Report](SOURCE_PARITY.md) records 27 exact, 16 documented, 199 unresolved and zero missing. Updated scripts, evidence and active records. [Local checks](ENGINEERING_EVIDENCE.md) passed 23 tests. Real archive check intentionally exited 1 on differences. No mhizha SKILL.md matched the requested read-only search. Continue BL-001 skill work separately. Next decide import drift.
+
+## 2026-12-14 UTC · BRAND-001 · Codex
+
+Branch brand/official-mhizha from b8d9277d1d000a0099fcc0d4ab5f9fb278bc4c5f. DES-001.01–03 and DES-002.01–03. Registered founder SVG, design specimen, guidelines, screenshots, regression tests and session records. Appended EVL-012 amendment and refreshed its SPEC_AUDIT blob, retaining NOT_REVIEWED. [Checks and limitations](ENGINEERING_EVIDENCE.md). No production UI, stage transition or ADR. Owner and reviewer unassigned. Next obtain PNG bytes and review placement proposals.

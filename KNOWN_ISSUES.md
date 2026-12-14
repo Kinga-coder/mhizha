@@ -1,5 +1,7 @@
 # Known Issues · TASK-002 · 2026-12-14 UTC
 
+BRAND-001 · PNG file bytes pending. Uploaded SVG matches the visible reference in composition. Exact comparison and small-icon treatment remain open. Preserve both masters when available.
+
 BL-001 open · archive verified, 199 undocumented import differences pending disposition. BL-001 skill item separate, no source or installed version found. BL-002 open · documentary audit completed, 55 source IDs retained, 13 unmapped and 42 candidate relationships pending decision. BL-003 open · Task 001 hosted CI succeeded at c1e96e4. Public distribution and access safeguards require founder review. See [risk findings](GATE_A.md).
 
 ## Historical TASK-001 snapshot
