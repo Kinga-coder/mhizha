@@ -57,3 +57,6 @@ See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and weekly inde
 
 ## v0.30 — External resource workstream
 Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Weekly independent review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
+
+## BRAND-001 · Official identity
+Read [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md) and the [asset register](branding/README.md) before interface or document design. Preserve original bytes, keep tenant marks separate and require founder approval for derivatives. Follow DES-001/002 and the existing implementation gates.
