@@ -1,6 +1,6 @@
 # Handover · TASK-002 · 2026-12-14 UTC
 
-BRAND-001 · 2026-12-14 UTC · branch brand/official-mhizha from b8d9277. Reproduce the isolated proof using [instructions](scripts/README.md). Retrieve the original PNG before exact fidelity review. No application build or approval.
+BRAND-001 · 2026-12-14 UTC · branch brand/official-mhizha from b8d9277. Reproduce the isolated proof using [instructions](scripts/README.md). Both masters match founder checksums. [Comparison](evidence/brand/comparison.png) recorded on PR #4. No application build or approval.
 
 Branch task-002-authority-traceability based on PR #2 c1e96e4, Linux and Python 3.12.14. Use the [script instructions](scripts/README.md) and [next actions](NEXT_ACTIONS.md). Keep PRs separate and the founder inputs outside the public repository. The ZIP matched the founder checksum. Review 199 undocumented import changes. The startup skill remains unavailable. This manual record supersedes earlier snapshots for TASK-002.
 

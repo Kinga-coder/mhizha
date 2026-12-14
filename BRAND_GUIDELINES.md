@@ -6,7 +6,7 @@ BRAND-001 · Official founder artwork · Placement and sizing proposals for desi
 
 ## Original artwork
 
-Use the [original SVG](branding/Mhizha-logo.svg) as a single image. The potter, vessel, lettering and underline travel together. Preserve the 879 × 996 viewBox, transparent areas, colours and orientation. Never crop, trace, stretch, rotate, mirror for RTL, animate the paths, outline, recolour, retouch or detach the lettering. Do not run source optimisation on masters. A replacement or derivative needs explicit founder approval.
+The first design is the founder-approved identity for all future UI/UX. Use the [original SVG](branding/Mhizha-logo.svg) for scalable placements and the [original PNG](branding/Mhizha-logo.png) for raster-only software or fallback. Preserve each intrinsic ratio and centre within its slot. The PNG is 1800 × 2040. Use the entire mark as a single image. The potter, vessel, lettering and underline travel together. Preserve the 879 × 996 viewBox, transparent areas, colours and orientation. Never crop, trace, stretch, rotate, mirror for RTL, animate the paths, outline, recolour, retouch or detach the lettering. Do not run source optimisation on masters. A replacement or derivative needs explicit founder approval.
 
 The [asset register](branding/README.md) records provenance. Keep all product references pointed at that central directory through the eventual build's asset resolver. Screenshots are evidence only.
 

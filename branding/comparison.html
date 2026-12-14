@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mhizha · Master comparison</title>
+<style>
+body {margin:0;padding:2rem;background:#f6f3ef;color:#542709;font:1rem system-ui}
+main {max-width:55rem;margin:auto}
+h1 {font:normal 2rem Georgia,serif}
+section {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+figure {margin:0;background:white;text-align:center;padding:2rem}
+img {width:min(100%,300px);height:auto}
+figcaption {margin-top:1.5rem}
+output {display:block;margin-top:1rem;line-height:1.6}
+</style>
+<main>
+<h1>Mhizha · Original artwork</h1>
+<section>
+<figure><img src="Mhizha-logo.svg" alt="Mhizha"><figcaption>SVG · 879 × 996</figcaption></figure>
+<figure><img src="Mhizha-logo.png" alt="Mhizha"><figcaption>PNG · 1800 × 2040</figcaption></figure>
+</section>
+<output>Comparing on the PNG canvas…</output>
+</main>
+<script>
+async function compare() {
+  const images = Array.from(document.images);
+  await Promise.all(images.map(image => image.decode()));
+  const canvas = document.createElement('canvas');
+  const w = canvas.width = images[1].naturalWidth;
+  const h = canvas.height = images[1].naturalHeight;
+  const ctx = canvas.getContext('2d', {willReadFrequently:true});
+  const [svg,png] = images.map(image => {
+    ctx.clearRect(0,0,w,h);
+    const scale = Math.min(w/image.naturalWidth,h/image.naturalHeight);
+    const width = image.naturalWidth*scale, height = image.naturalHeight*scale;
+    ctx.drawImage(image,(w-width)/2,(h-height)/2,width,height);
+    return ctx.getImageData(0,0,w,h).data;
+  });
+  let union=0, intersection=0, changed=0;
+  for (let i=0; i<svg.length; i+=4) {
+    const a=svg[i+3]>=128, b=png[i+3]>=128;
+    if (a || b) union++;
+    if (a && b) intersection++;
+    if (svg[i]!==png[i] || svg[i+1]!==png[i+1] ||
+        svg[i+2]!==png[i+2] || svg[i+3]!==png[i+3]) changed++;
+  }
+  return 'Silhouette overlap '+(100*intersection/union).toFixed(2)+'% · '+
+    changed.toLocaleString('en-US')+' pixels differ in RGBA on the 1800 × 2040 canvas.';
+}
+compare().then(result => document.querySelector('output').textContent=result)
+  .catch(() => document.querySelector('output').textContent='Comparison failed. Serve this directory over localhost.');
+</script>
+</html>

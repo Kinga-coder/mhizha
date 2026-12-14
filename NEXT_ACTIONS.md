@@ -1,6 +1,6 @@
 # Next Actions · TASK-002 · 2026-12-14 UTC
 
-BRAND-001 · In parallel with S01, secure the source PNG, compare at native resolution and review sizes and icon options before DES-002 integration. Existing Gate A priorities remain.
+BRAND-001 · In parallel with S01, preserve the verified pair and review sizes and icon options before DES-002 integration. Existing Gate A priorities remain.
 
 1. BL-001 · Decide disposition of the [199 import differences](SOURCE_PARITY.md). Continue the separate mhizha-start provenance search.
 2. BL-002 · Review [36 findings](CONFLICTS.csv) and [55 amendment records](AMENDMENTS.csv), resolve 13 open mappings, name reviewers and confirm authority.

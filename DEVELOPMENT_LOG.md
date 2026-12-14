@@ -47,3 +47,7 @@ Founder ZIP subsequently attached. Supersedes the initial availability note. Ver
 ## 2026-12-14 UTC · BRAND-001 · Codex
 
 Branch brand/official-mhizha from b8d9277d1d000a0099fcc0d4ab5f9fb278bc4c5f. DES-001.01–03 and DES-002.01–03. Registered founder SVG, design specimen, guidelines, screenshots, regression tests and session records. Appended EVL-012 amendment and refreshed its SPEC_AUDIT blob, retaining NOT_REVIEWED. [Checks and limitations](ENGINEERING_EVIDENCE.md). No production UI, stage transition or ADR. Owner and reviewer unassigned. Next obtain PNG bytes and review placement proposals.
+
+### BRAND-001 · Founder package follow-up · 2026-12-14 UTC
+
+PR #4 after 1475c6c. Verified both supplied checksums before processing. Stored original PNG beside identical SVG. Added comparison proof, PNG regression test and [measurements](ENGINEERING_EVIDENCE.md). All four integrity groups and 26 unit tests passed. PNG custody resolved. Next review size and icon proposals. No gate changes.
