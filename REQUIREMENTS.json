@@ -1,0 +1,1726 @@
+{
+  "version": "TASK-003",
+  "state": "PROPOSED",
+  "original": {
+    "path": "FEATURE_REGISTER.json",
+    "sha256": "d105dc0a5b803f79a99cb65ca8e433bf3640bb1dc790bb119a9e7ff6c5a19921",
+    "count": 295,
+    "tracker": "EVL-014_Implementation_Tracker.md"
+  },
+  "approval": "Founder scope decision and independent domain review required before inclusion. Subsequent acceptance needs separate evidence and approval.",
+  "amendments": {
+    "PRA-01": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "05c4c4c107a03ebd818d1c88224fd5a6143f84c3c76016c1f00a868d8936b5df"
+      },
+      "packages": [
+        "EXP-001",
+        "LXP-001",
+        "RES-003"
+      ],
+      "related": [
+        "LXP-001.02",
+        "EXP-001.01",
+        "RES-003.05"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Separate mode checks omit integration",
+      "supplement": {
+        "id": "SUP-PRA-01",
+        "state": "PROPOSED",
+        "test": "A learner follows one linked case through all five environments with the same project identity and traceable results."
+      },
+      "method": "Demonstrate one linked journey across all five environments",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-02": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "75814227a9e19d2f883ce94ced934ab844fb4c5e6cd110007d2cf65f49e06fe6"
+      },
+      "packages": [
+        "CORE-001",
+        "UI-001"
+      ],
+      "related": [
+        "CORE-001.01",
+        "UI-001.02",
+        "UI-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Registry and permissions omit recognition",
+      "supplement": {
+        "id": "SUP-PRA-02",
+        "state": "PROPOSED",
+        "test": "A reviewer identifies the referenced equipment from the asset and matches every rated terminal to its symbol and port type."
+      },
+      "method": "Check recognisable asset and port identities against a rights-cleared reference",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-03": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "31b4de68e99b54fdadde815133b79d97b650e139be3492fef37e4be3047a4664"
+      },
+      "packages": [
+        "EDT-001",
+        "UI-001"
+      ],
+      "related": [
+        "UI-001.01",
+        "EDT-001.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Topology checks omit route edits",
+      "supplement": {
+        "id": "SUP-PRA-03",
+        "state": "PROPOSED",
+        "test": "Moving a route preserves connectivity and undo restores identical nets in both views, including an unconnected crossing."
+      },
+      "method": "Round-trip wiring views and compare nets including crossings",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-04": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "e965fef49a17f3db6cb777535b0b7256e45bc2364f4cde0686a77b15f7bba05f"
+      },
+      "packages": [
+        "INS-001"
+      ],
+      "related": [
+        "INS-001.01",
+        "INS-001.03",
+        "INS-001.04"
+      ],
+      "review": "PARTIAL",
+      "gap": "Instrument types omit result provenance",
+      "supplement": {
+        "id": "SUP-PRA-04",
+        "state": "PROPOSED",
+        "test": "Every displayed reading traces to a pinned circuit solution, mode, range, placement, unit and documented loading limit."
+      },
+      "method": "Benchmark loaded readings and invalid connections",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-05": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "bf7cfd0100ba670d2f0960bca9213ffa2351528b3079aa506ead9266f01fb277"
+      },
+      "packages": [
+        "CUR-002",
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.02",
+        "CUR-002.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Linked results omit full practical sequence",
+      "supplement": {
+        "id": "SUP-PRA-05",
+        "state": "PROPOSED",
+        "test": "Each practical lesson records recognition, drawing interpretation, prediction, assembly, measurement, calculation, explanation, fault diagnosis, independent assessment and real-world transfer, with reviewed exceptions."
+      },
+      "method": "Observe complete prediction to measurement and reporting sequence",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-06": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "0c80d2e00193fef8051bd35f537d5f91721b0418feafc86c8cda9076fd9416bc"
+      },
+      "packages": [
+        "ASM-001",
+        "ASM-005",
+        "ASM-008"
+      ],
+      "related": [
+        "ASM-001.03",
+        "ASM-005.03",
+        "ASM-008.04"
+      ],
+      "review": "PARTIAL",
+      "gap": "Policy alone cannot show withheld assistance",
+      "supplement": {
+        "id": "SUP-PRA-06",
+        "state": "PROPOSED",
+        "test": "A guided error receives causal feedback while an independent attempt exposes no solution before immutable submission and stores separate method, safety, interpretation and result scores without implying physical certification."
+      },
+      "method": "Replay guided and formal attempts and check solution isolation",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-07": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "3e37c53071592553c557abc352ec391a4bbe0cdf552a4dd45c423f4007df4a93"
+      },
+      "packages": [
+        "ASM-008",
+        "CUR-002"
+      ],
+      "related": [
+        "ASM-008.02",
+        "STD-001-A"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Valid designs and citations omit a complete professional dossier",
+      "supplement": {
+        "id": "SUP-PRA-07",
+        "state": "PROPOSED",
+        "test": "A reviewed project connects requirements to selection, drawings, protection, commissioning plan, troubleshooting, jurisdiction, sources and stated limitations."
+      },
+      "method": "Inspect a complete professional project and commissioning record",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-08": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "4c8b8fafa1b5c94879366cfbfaff9dcfbc30914c4874d970f2c03ef5ab812229"
+      },
+      "packages": [
+        "ASM-008",
+        "ASM-009"
+      ],
+      "related": [
+        "ASM-008.03",
+        "ASM-009.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Scoring rules omit simulation boundaries",
+      "supplement": {
+        "id": "SUP-PRA-08",
+        "state": "PROPOSED",
+        "test": "A virtual hazard exercise requires isolation, verification and supervision decisions, exposes no live control and blocks competence on a critical failure despite full other marks."
+      },
+      "method": "Simulate unsafe actions and check blocking without live control",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-09": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "bd72c82c6db4b5ff410bb7e6eafe6b0284131dd3e6f7b7443c256f5cb893f0dd"
+      },
+      "packages": [
+        "ACC-001",
+        "LXP-004",
+        "OFF-001"
+      ],
+      "related": [
+        "ACC-001.01",
+        "OFF-001.01",
+        "LXP-004.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Basic keyboard and cache tests omit integrated access",
+      "supplement": {
+        "id": "SUP-PRA-09",
+        "state": "PROPOSED",
+        "test": "A shared low-spec device completes a localised 2D lesson by keyboard and touch under constrained connectivity without AI, with downloadable text and no prior tenant data."
+      },
+      "method": "Run keyboard and touch workshop under throttling and offline",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-10": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "a923f75de31924628d2623071701ffc5fb23cb8bf020c0be004d41a26e70a3e9"
+      },
+      "packages": [
+        "ASSUR-001",
+        "SIM-001"
+      ],
+      "related": [
+        "ASSUR-001.01",
+        "ASSUR-001.04",
+        "SIM-001.04"
+      ],
+      "review": "PARTIAL",
+      "gap": "Fixture approval omits deterministic provenance",
+      "supplement": {
+        "id": "SUP-PRA-10",
+        "state": "PROPOSED",
+        "test": "Each released model links its passport and limits to deterministic results, analytical and independent comparisons and applicable conservation and convergence checks with specialist sign-off."
+      },
+      "method": "Compare analytical and independent references with documented tolerances",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-11": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "a3a1fd762744c30064a2ce258f83ba7328d52422b03a44c9915536ee50761d44"
+      },
+      "packages": [
+        "RES-002",
+        "RES-003"
+      ],
+      "related": [
+        "RES-002.05",
+        "RES-003.04",
+        "RES-003.05"
+      ],
+      "review": "PARTIAL",
+      "gap": "Replay alone omits fidelity claims",
+      "supplement": {
+        "id": "SUP-PRA-11",
+        "state": "PROPOSED",
+        "test": "An independent replay identifies the shared model, equation version, uncertainty and validation envelope and flags every out-of-envelope conclusion."
+      },
+      "method": "Replay versioned research export with uncertainty analysis",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "PRA-12": {
+      "source": {
+        "path": "PRACTICAL_ENGINEERING_CHARTER.md",
+        "sha256": "904b304906e2ce4dc0870e506314470efada07eaf0d87e57d4b2c00c8cfebdf3"
+      },
+      "packages": [
+        "CUR-001"
+      ],
+      "related": [
+        "CUR-001.01",
+        "CUR-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Inventory alone omits depth",
+      "supplement": {
+        "id": "SUP-PRA-12",
+        "state": "PROPOSED",
+        "test": "Each of 191 IDs has a depth and overlap decision including solar prerequisites, with proposed solar topics kept separate from released modules."
+      },
+      "method": "Check 191 IDs and prerequisite overlap including proposed solar scope",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LIT-01": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "f37a52e68bc88c388623d97b35609a51b7d9df13181f2c7d9025e331d6a4f46b"
+      },
+      "packages": [
+        "LRN-001",
+        "UI-001"
+      ],
+      "related": [
+        "LRN-001.03",
+        "UI-001.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Recognition checks omit direction",
+      "supplement": {
+        "id": "SUP-LIT-01",
+        "state": "PROPOSED",
+        "test": "A learner maps unfamiliar equipment to an authorised symbol and back, identifying terminals, ratings and generic versus manufacturer-specific features."
+      },
+      "method": "Test physical to symbol recognition and reverse lookup",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LIT-02": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "6f9b1a978920e1857ebcf05a7df7ebd0f5a77c6d0b877b7a766a2ee3bac492fa"
+      },
+      "packages": [
+        "LOC-001",
+        "LRN-001"
+      ],
+      "related": [
+        "LRN-001.03",
+        "LOC-001.03"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Recognition and units omit document literacy",
+      "supplement": {
+        "id": "SUP-LIT-02",
+        "state": "PROPOSED",
+        "test": "On an unseen drawing and datasheet a learner decodes tags, abbreviations, units, prefixes and ratings and explains the operational consequence."
+      },
+      "method": "Interpret units tags and terminology from unseen technical drawings",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LIT-03": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "6f22c2fcd5ecd0df3f332755fdd086686b1589018edc5308572375f5f5a759e3"
+      },
+      "packages": [
+        "INS-001"
+      ],
+      "related": [
+        "INS-001.01",
+        "INS-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Loading omits control fidelity",
+      "supplement": {
+        "id": "SUP-LIT-03",
+        "state": "PROPOSED",
+        "test": "The model responds to probe, port, range and mode changes and reports resolution, accuracy, loading and calibration limits against reference readings."
+      },
+      "method": "Vary probe setup range loading and calibration against references",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LIT-04": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "6a246245200beb9046903191d49e7e39fd20509143f88f1a1a0d76f123679fbe"
+      },
+      "packages": [
+        "INS-001",
+        "LXP-004"
+      ],
+      "related": [
+        "INS-001.04",
+        "LXP-004.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Device review is distinct from learner assessment",
+      "supplement": {
+        "id": "SUP-LIT-04",
+        "state": "PROPOSED",
+        "test": "An unaided learner interprets a drawing, identifies the equipment, configures the instrument and justifies a reading including uncertainty."
+      },
+      "method": "Observe independent instrument selection interpretation and uncertainty explanation",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "MOB-01": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "2f0404ebb91b810efd029a40f15e47146470cfcef009a3b204184bfbc080471a"
+      },
+      "packages": [
+        "ACC-001"
+      ],
+      "related": [
+        "ACC-001.01",
+        "ACC-001.04"
+      ],
+      "review": "PARTIAL",
+      "gap": "Keyboard operation omits phone task parity",
+      "supplement": {
+        "id": "SUP-MOB-01",
+        "state": "PROPOSED",
+        "test": "Android and iOS browser runs complete the same workshop by tap-to-connect and keyboard without mandatory drag or desktop fallback."
+      },
+      "method": "Complete wiring by touch and keyboard on Android and iOS",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "MOB-02": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "1160ec4c61e3de0b7c813b150dbfbe9db099e0ab520c7b7ed4da25c71be09eda"
+      },
+      "packages": [
+        "OFF-001"
+      ],
+      "related": [
+        "OFF-001.01",
+        "OFF-001.02",
+        "OFF-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Sync alone omits asset availability",
+      "supplement": {
+        "id": "SUP-MOB-02",
+        "state": "PROPOSED",
+        "test": "A user sees download size, resumes an interrupted pack, completes supported lessons and simulations offline and reconnects without losing state."
+      },
+      "method": "Interrupt download and sync then verify recoverable local work",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "MOB-03": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "17ea5acb1e52e033a1e39ca89b8c082e71391a941905e9fdb9913758b357f39b"
+      },
+      "packages": [
+        "ACC-001",
+        "LXP-004"
+      ],
+      "related": [
+        "LXP-004.02",
+        "ACC-001.05"
+      ],
+      "review": "PARTIAL",
+      "gap": "Usability review lacks a device evidence matrix",
+      "supplement": {
+        "id": "SUP-MOB-03",
+        "state": "PROPOSED",
+        "test": "Release records identify low-cost Android and iOS device, viewport, network loss, touch outcomes and all blocking defects per core task."
+      },
+      "method": "Record low-cost phone workshop outcomes under network interruption",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CTX-01": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "8ec0530459a6990cc47b396149dad34577599669b346e778173aad4c4a35a89b"
+      },
+      "packages": [
+        "CUR-002",
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.01",
+        "CUR-002.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Authored content omits sequencing",
+      "supplement": {
+        "id": "SUP-CTX-01",
+        "state": "PROPOSED",
+        "test": "Each applicable lesson introduces its equipment in context before first use without requiring an unexplained library lookup."
+      },
+      "method": "Check equipment instruction occurs before practical use",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CTX-02": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "907f4cfda52a7c03cc6be50e2f7dff94dc8c0935d8aaf1de1e23fde3180f048a"
+      },
+      "packages": [
+        "LRN-001",
+        "UI-001"
+      ],
+      "related": [
+        "LRN-001.03",
+        "UI-001.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Ratings alone omit operating principles",
+      "supplement": {
+        "id": "SUP-CTX-02",
+        "state": "PROPOSED",
+        "test": "Every first introduction pairs purpose, physical construction, principle, symbol, drawing context, terminals and limits with a recognition check."
+      },
+      "method": "Inspect construction purpose symbol ratings and terminal explanations",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CTX-03": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "b769a2bce7c074371f66e8876cef82b124980ccc00d242b0f6539ebf669ea8d0"
+      },
+      "packages": [
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Prediction links omit assembly sequence",
+      "supplement": {
+        "id": "SUP-CTX-03",
+        "state": "PROPOSED",
+        "test": "A walkthrough progresses from explanation and recognition through prediction, guided operation, instrument setup and interpretation to independent transfer."
+      },
+      "method": "Observe ordered recognition prediction assembly and measurement",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CTX-04": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "738842081d9cebb29cd617f59ba027b1191d2d300c10185d32684e501cd9ff96"
+      },
+      "packages": [
+        "LXP-002"
+      ],
+      "related": [
+        "LXP-002.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Progress alone conflates mastery",
+      "supplement": {
+        "id": "SUP-CTX-04",
+        "state": "PROPOSED",
+        "test": "Exposure, guided practice and independent competence are separately recoverable per equipment, symbol, term and instrument, and viewing cannot confer mastery."
+      },
+      "method": "Compare exposure practice and independent competency records",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CTX-05": {
+      "source": {
+        "path": "ENGINEERING_LITERACY_MOBILE.md",
+        "sha256": "642bff94545374d3f96bed6bd0ee4a996eb140a12e596b8ceb26b2a5da68a0a4"
+      },
+      "packages": [
+        "CUR-001"
+      ],
+      "related": [
+        "CUR-001.02",
+        "CUR-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Plan review omits contextual coverage",
+      "supplement": {
+        "id": "SUP-CTX-05",
+        "state": "PROPOSED",
+        "test": "All 191 records identify missing introductions, prerequisites, depth, practical tasks and assessments, with unresolved gaps explicitly flagged."
+      },
+      "method": "Review 191 drafts for introductions prerequisites and assessment",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "TLS-01": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "d57859b8f3cc66dab5b37a038173f40e1013ef9923bbeb507ce1e4ec9dc5fdd3"
+      },
+      "packages": [
+        "ASM-002",
+        "CUR-002"
+      ],
+      "related": [
+        "CUR-002.01",
+        "ASM-002.02"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Lesson authorship omits tool readiness",
+      "supplement": {
+        "id": "SUP-TLS-01",
+        "state": "PROPOSED",
+        "test": "Before use the learner recognises and selects the correct tool and checks condition, limits, technique, maintenance and calibration where applicable."
+      },
+      "method": "Observe tool selection inspection and technique before use",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "TLS-02": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "c8b140f733b5bb76fcdaec587830e40cc9f0db6095d3f7b90761d64093936fe7"
+      },
+      "packages": [
+        "ASSUR-001",
+        "SIM-001"
+      ],
+      "related": [
+        "ASSUR-001.01",
+        "SIM-001.03"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Numerical residuals cannot justify workmanship effects",
+      "supplement": {
+        "id": "SUP-TLS-02",
+        "state": "PROPOSED",
+        "test": "A workmanship scenario ties an observable change to a sourced mechanism and validated bounds or clearly labels it illustrative and excludes quantitative competency claims."
+      },
+      "method": "Review physical justification and bounds of workmanship effects",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "SAF-P01": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "a15e9547267b7c59e74ef2723faf4940f9453fa27f1036479156158da2993897"
+      },
+      "packages": [
+        "ASM-002"
+      ],
+      "related": [
+        "ASM-002.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Threshold approval omits contextual hazard review",
+      "supplement": {
+        "id": "SUP-SAF-P01",
+        "state": "PROPOSED",
+        "test": "Each task records hazard, risk, hierarchy of controls, isolation and verification rationale reviewed by a safety specialist."
+      },
+      "method": "Review task hazard analysis isolation controls and thresholds",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "SAF-P02": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "7852376e30e081364221b274ce8a25a242103b61b1f82ed28fd9376131d40dff"
+      },
+      "packages": [
+        "ASM-008",
+        "ASM-009"
+      ],
+      "related": [
+        "ASM-008.03",
+        "ASM-009.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Detection alone omits timing",
+      "supplement": {
+        "id": "SUP-SAF-P02",
+        "state": "PROPOSED",
+        "test": "A guided simulation prompts controls before exposure and an independent attempt requires unaided identification and blocks unsafe completion."
+      },
+      "method": "Attempt unsafe actions in guided and independent virtual modes",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "SAF-P03": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "42c1b4f8dd215e82603ed4b1fa4b5dee45ffeb44a3715479ea19473ba36511b0"
+      },
+      "packages": [
+        "ASM-002",
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.02",
+        "ASM-002.03"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Prediction omits control rationale",
+      "supplement": {
+        "id": "SUP-SAF-P03",
+        "state": "PROPOSED",
+        "test": "A learner explains an incident mechanism and distinguishes personal protection from system controls in an unseen scenario using an independently reviewed rubric."
+      },
+      "method": "Assess causal explanation of controls using incident scenarios",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "SAF-P04": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "3c27bddbe02c2423b793fa268e644f2abfbffe1902c4c7a1b1be6af0c86c07be"
+      },
+      "packages": [
+        "LXP-004",
+        "OPS-001"
+      ],
+      "related": [
+        "LXP-004.03",
+        "OPS-001.05"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Transfer scores do not authorise physical work",
+      "supplement": {
+        "id": "SUP-SAF-P04",
+        "state": "PROPOSED",
+        "test": "Each proposed physical transfer task has explicit prerequisites, scope limits, supervisor and instructor checklist. Missing supervision prevents progression."
+      },
+      "method": "Review supervised transfer checklist prerequisites and boundaries",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "SAF-P05": {
+      "source": {
+        "path": "TOOLS_WORKMANSHIP_SAFETY.md",
+        "sha256": "82672ea15783c71a9a95318d5c9ed2b96dc853330f79a7afaeff996292587d71"
+      },
+      "packages": [
+        "ASM-009"
+      ],
+      "related": [
+        "ASM-009.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Universal gates omit proportionality",
+      "supplement": {
+        "id": "SUP-SAF-P05",
+        "state": "PROPOSED",
+        "test": "Low-risk tasks show short contextual prompts while elevated-risk cases enforce pre-task safety decisions with no critical override."
+      },
+      "method": "Compare low-risk prompts and high-risk mandatory stops",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CAU-01": {
+      "source": {
+        "path": "EVL-032_Learning_Experience.md",
+        "sha256": "fdcc8814c80fa80b4f3d675a0cd50ffb61d65161713b6ef145c2b3996fe693ec"
+      },
+      "packages": [
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Prerequisite explanation omits variables",
+      "supplement": {
+        "id": "SUP-CAU-01",
+        "state": "PROPOSED",
+        "test": "Before adjustment every controllable variable has a physical definition, units, real causes, observable measurement and consequence."
+      },
+      "method": "Inspect physical cause units and measurement before variable adjustment",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CAU-02": {
+      "source": {
+        "path": "EVL-032_Learning_Experience.md",
+        "sha256": "bc45227dc5bdbf13af251f7639656a6f36bf3fd8c39a9e3214ebaa81ffea5f34"
+      },
+      "packages": [
+        "EXP-001",
+        "IEE-002"
+      ],
+      "related": [
+        "EXP-001.02",
+        "IEE-002.02"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Parameter controls omit physical interventions",
+      "supplement": {
+        "id": "SUP-CAU-02",
+        "state": "PROPOSED",
+        "test": "An experiment starts from a realistic intervention, links it to a bounded parameter and identifies any illustrative response before manipulation."
+      },
+      "method": "Compare realistic interventions with model responses and limits",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CAU-03": {
+      "source": {
+        "path": "EVL-032_Learning_Experience.md",
+        "sha256": "d6db3a5b25061c3bd7bb57a967080e052f470332d450e446fe3e96c4b166c894"
+      },
+      "packages": [
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Linked calculations omit mechanism",
+      "supplement": {
+        "id": "SUP-CAU-03",
+        "state": "PROPOSED",
+        "test": "A recorded example traces action to mechanism, parameter, equation, observed measurement, consequence and practical decision without a missing link."
+      },
+      "method": "Trace action through mechanism equation measurement and consequence",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "CAU-04": {
+      "source": {
+        "path": "EVL-032_Learning_Experience.md",
+        "sha256": "8dd9d16dd4bdc88d992946dc366abf6b92d9a4b86c924108874539ebfcfc2564"
+      },
+      "packages": [
+        "LXP-004"
+      ],
+      "related": [
+        "LXP-004.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Generic transfer omits causal scoring",
+      "supplement": {
+        "id": "SUP-CAU-04",
+        "state": "PROPOSED",
+        "test": "An unseen fault requires prediction, measured evidence, explanation and corrective reasoning. A numerical answer alone fails."
+      },
+      "method": "Score causal predictions and corrective decisions on unseen tasks",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-01": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "7e31fe26cfb9e26f1e51ceb7a04326152dd6d66438802acd146e4a99c738642f"
+      },
+      "packages": [
+        "CUR-002"
+      ],
+      "related": [
+        "CUR-002.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Worked examples omit authentic setting",
+      "supplement": {
+        "id": "SUP-RWF-01",
+        "state": "PROPOSED",
+        "test": "Each lesson including mathematics has a recognisable application and recorded justification for any abstraction."
+      },
+      "method": "Review authentic application and justification of abstractions per lesson",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-02": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "1eb0ebb02c91bc471171973c8b601518311195b81473dff6bbfa8665f3551214"
+      },
+      "packages": [
+        "UI-001"
+      ],
+      "related": [
+        "UI-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Asset permission omits physical operation",
+      "supplement": {
+        "id": "SUP-RWF-02",
+        "state": "PROPOSED",
+        "test": "A reviewer compares geometry, labels, controls, tools and installation context to the reference and verifies actual interaction points."
+      },
+      "method": "Compare controls geometry and labels with authorised reference assets",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-03": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "ea2d51789695080d451a44f7d513f9ff4e8fb4c6cc58428088121e477a386f8b"
+      },
+      "packages": [
+        "CORE-001",
+        "MAT-001",
+        "UI-001"
+      ],
+      "related": [
+        "CORE-001.01",
+        "UI-001.01",
+        "MAT-001.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Two-view parity omits scientific links",
+      "supplement": {
+        "id": "SUP-RWF-03",
+        "state": "PROPOSED",
+        "test": "One selected terminal or component resolves consistently across physical, schematic, scientific and mathematical views after revision."
+      },
+      "method": "Follow stable identities across four representations",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-04": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "09274a78e7029f7bfa089599e2a3966c4cde5313769fb26006a086a7b17b8f2d"
+      },
+      "packages": [
+        "ASM-008",
+        "EDT-001"
+      ],
+      "related": [
+        "EDT-001.02",
+        "ASM-008.01"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Connectivity checks omit realistic actions",
+      "supplement": {
+        "id": "SUP-RWF-04",
+        "state": "PROPOSED",
+        "test": "A learner completes a realistic inspection and operation with relevant tools and observable consequences without substituting a numeric shortcut."
+      },
+      "method": "Observe realistic operations and compare physical consequences",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-05": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "61f8477c47632d975791c35b4564a787bd0cbbd0791a3dbedec2e2292727488f"
+      },
+      "packages": [
+        "ASM-008"
+      ],
+      "related": [
+        "ASM-008.01",
+        "ASM-008.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Topology scoring omits professional judgment",
+      "supplement": {
+        "id": "SUP-RWF-05",
+        "state": "PROPOSED",
+        "test": "A practical submission includes measurements, fault evidence, drawing, safety decisions and justified documentation for applicable tasks."
+      },
+      "method": "Assess realistic fault diagnosis documentation and safety decisions",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-06": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "e02b81ec0ac590a0cd5c0414f174c15ad31dce1b2a22b6b88c794ca4d11dcaa8"
+      },
+      "packages": [
+        "ACC-001",
+        "LXP-004"
+      ],
+      "related": [
+        "ACC-001.04",
+        "LXP-004.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Zoom alone omits recognisability",
+      "supplement": {
+        "id": "SUP-RWF-06",
+        "state": "PROPOSED",
+        "test": "Optimised assets remain recognisable and operable at phone scale with accessible alternatives and no mandatory 3D."
+      },
+      "method": "Inspect recognisability zoom and touch alternatives on phones",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-07": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "ffafbfba7fe1b6e4d4aa45b071ecc63aeb1fa98123c1fdf16493287c1ff188eb"
+      },
+      "packages": [
+        "LXP-004",
+        "UI-001"
+      ],
+      "related": [
+        "UI-001.03",
+        "LXP-004.01",
+        "LXP-004.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Separate reviews omit the per-lesson bundle",
+      "supplement": {
+        "id": "SUP-RWF-07",
+        "state": "PROPOSED",
+        "test": "Each lesson record binds source rights, recognition review, physical-symbol correspondence, limitations and independent transfer evidence to one version."
+      },
+      "method": "Inspect rights mapping recognition and transfer evidence per lesson",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "RWF-08": {
+      "source": {
+        "path": "REAL_WORLD_FIDELITY.md",
+        "sha256": "eb86a96ae254c53bb5662569aef0330860347fc2ed0a486b9658046bb0035e82"
+      },
+      "packages": [
+        "CUR-001",
+        "DOC-001"
+      ],
+      "related": [
+        "DOC-001.02",
+        "CUR-001.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "General audits omit explicit fidelity decisions",
+      "supplement": {
+        "id": "SUP-RWF-08",
+        "state": "PROPOSED",
+        "test": "All 36 specifications and 191 drafts carry a fidelity and earlier-amendment disposition, with separate DC and PV evidence before their respective gates."
+      },
+      "method": "Audit 36 specifications and 191 drafts against fidelity and workshop gates",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-01": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "b3eac58c0c880e012da785822bdb7d007c5220a52eca97ea531c5456b17ec486"
+      },
+      "packages": [
+        "ASM-002",
+        "CUR-001"
+      ],
+      "related": [
+        "ASM-002.01",
+        "CUR-001.03"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Prerequisites omit a finite exit",
+      "supplement": {
+        "id": "SUP-BAL-01",
+        "state": "PROPOSED",
+        "test": "Every pathway names entry conditions, outcomes, effort estimate, assessments and an explicit completion boundary."
+      },
+      "method": "Review finite pathway boundaries workload and exit competencies",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-02": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "cd2d1ef845bff0e854c402c0a1e609af213e6a71c87456831c911e98545d293f"
+      },
+      "packages": [
+        "CUR-001",
+        "LXP-005"
+      ],
+      "related": [
+        "CUR-001.03",
+        "LXP-005.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Dependencies omit reuse",
+      "supplement": {
+        "id": "SUP-BAL-02",
+        "state": "PROPOSED",
+        "test": "Repeated concepts and assets resolve to one canonical version with contextual retrieval and no conflicting lesson copies."
+      },
+      "method": "Trace reused assets and canonical concepts across pathways",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-03": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "802305c2f96599a4a69a38d8ed5da9906d632d0afe391260df053d4923ad2fac"
+      },
+      "packages": [
+        "LRN-001"
+      ],
+      "related": [
+        "LRN-001.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Depth settings omit workload boundaries",
+      "supplement": {
+        "id": "SUP-BAL-03",
+        "state": "PROPOSED",
+        "test": "Essential, extended and advanced activities are labelled separately and optional work cannot silently become a graduation condition."
+      },
+      "method": "Compare essential optional and advanced content boundaries",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-04": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "e5828da2ff35d11a6e5d56d8cee8391bd0e83e9e27d1f9d3a26297e6f6d62953"
+      },
+      "packages": [
+        "CUR-001",
+        "LXP-001"
+      ],
+      "related": [
+        "LXP-001.04",
+        "CUR-001.02"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Measurement plans omit focused workload",
+      "supplement": {
+        "id": "SUP-BAL-04",
+        "state": "PROPOSED",
+        "test": "Each core lesson states one coherent outcome and compares measured time with indicative 10–20 minute learning and 15–40 minute practical ranges, documenting justified exceptions."
+      },
+      "method": "Measure lesson and practical durations against indicative ranges",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-05": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "51d20ddc64362f72a41931f72f25e0d4f27c4473fb77c74c011d3c97e4d775e1"
+      },
+      "packages": [
+        "ASM-002",
+        "ASM-009"
+      ],
+      "related": [
+        "ASM-002.01",
+        "ASM-009.02"
+      ],
+      "review": "PARTIAL",
+      "gap": "Scoring checks omit duplicate workload",
+      "supplement": {
+        "id": "SUP-BAL-05",
+        "state": "PROPOSED",
+        "test": "Each project maps outcomes once and removes redundant assessment without losing safety or competence evidence."
+      },
+      "method": "Check project coverage against competency map and prevent double scoring",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-06": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "b51ded59f357ec54e159f681eec17b533c0f46d052316cab89de7e9b72081112"
+      },
+      "packages": [
+        "CUR-001"
+      ],
+      "related": [
+        "CUR-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Priorities omit workload audit",
+      "supplement": {
+        "id": "SUP-BAL-06",
+        "state": "PROPOSED",
+        "test": "All 191 drafts and the proposed solar pathway have prerequisite, duplication, essential-content and workload findings before expansion."
+      },
+      "method": "Audit prerequisites repetition and workload across existing and proposed scope",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "BAL-07": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "ee8e9e8654f28fcc6ae2b70b31adf341eec98763faec45f15b93d3c57addc171"
+      },
+      "packages": [
+        "LXP-004",
+        "LXP-005"
+      ],
+      "related": [
+        "LXP-004.03",
+        "LXP-005.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Retention alone omits completion bias",
+      "supplement": {
+        "id": "SUP-BAL-07",
+        "state": "PROPOSED",
+        "test": "Representative pilot results report time, completion, retention, transfer and assessment performance including missing observations and a documented revision decision."
+      },
+      "method": "Measure completion time retention and transfer in representative cohorts",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LINK-01": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "222575d92fd3cb93cc52dcd6452287d611034bdd0b7cde233558b0bcbcf5d4a7"
+      },
+      "packages": [
+        "CUR-001",
+        "LXP-003"
+      ],
+      "related": [
+        "CUR-001.03",
+        "LXP-003.01"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Prerequisite lists omit deep-link stability",
+      "supplement": {
+        "id": "SUP-LINK-01",
+        "state": "PROPOSED",
+        "test": "Stable IDs resolve concept, lesson, equipment, instrument and equation targets after revision with no ambiguous destination."
+      },
+      "method": "Resolve stable deep links across concept and equipment revisions",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LINK-02": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "beff039c579be1734f259deb8d83d96ced8fa1e191a009052fd48c6f7a6fc4fe"
+      },
+      "packages": [
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.01",
+        "LXP-003.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Hints omit progressive navigation",
+      "supplement": {
+        "id": "SUP-LINK-02",
+        "state": "PROPOSED",
+        "test": "Inline definition, expanded explanation and full lesson can be opened progressively without losing context."
+      },
+      "method": "Exercise inline expandable and full lesson help",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LINK-03": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "5dc17ce11df1a4ef14d900a7f6eb470a1a33fd64d0a067e2e129f4a8e71f72ce"
+      },
+      "packages": [
+        "ASM-001",
+        "IEE-001"
+      ],
+      "related": [
+        "IEE-001.03",
+        "ASM-001.03"
+      ],
+      "review": "PARTIAL",
+      "gap": "Lab handoff omits protected return",
+      "supplement": {
+        "id": "SUP-LINK-03",
+        "state": "PROPOSED",
+        "test": "Opening and returning from a reference preserves position and experiment state and reveals no prohibited assessment help."
+      },
+      "method": "Round-trip references and compare experiment state and assessment restrictions",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LINK-04": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "c1edabecdc6a8cabd6b9ba62f26518d7ddf6b0be2318566e6e231c84747d8a4c"
+      },
+      "packages": [
+        "ASM-002",
+        "LXP-003"
+      ],
+      "related": [
+        "LXP-003.01",
+        "ASM-002.01"
+      ],
+      "review": "PARTIAL",
+      "gap": "Mappings omit diagnostic behaviour",
+      "supplement": {
+        "id": "SUP-LINK-04",
+        "state": "PROPOSED",
+        "test": "Required and optional links differ visibly and diagnostics offer allowed remediation while independent work enforces assistance policy."
+      },
+      "method": "Check prerequisites diagnostics remediation and formal assistance limits",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    },
+    "LINK-05": {
+      "source": {
+        "path": "CURRICULUM_BALANCE.md",
+        "sha256": "517151f7bf0336e7b9a848eef3755d4c4259b9f9dff4b88610ec415c8e37cc2e"
+      },
+      "packages": [
+        "CUR-001",
+        "OFF-001"
+      ],
+      "related": [
+        "OFF-001.01",
+        "CUR-001.03"
+      ],
+      "review": "NEW_PARTIAL",
+      "gap": "Eligibility omits graph integrity",
+      "supplement": {
+        "id": "SUP-LINK-05",
+        "state": "PROPOSED",
+        "test": "Automated checks catch broken links, duplicate ownership and prerequisite cycles, and phone tests verify offline targets or explicit unavailability."
+      },
+      "method": "Audit canonical ownership cycles duplicates and offline mobile navigation",
+      "owner": null,
+      "evidence": [],
+      "reviewer": null
+    }
+  },
+  "controls": {
+    "HK-01": {
+      "source": {
+        "path": "REPOSITORY_KEY.md",
+        "sha256": "9d392b8f81616cc3e5aac1b38cbcce49d89d198cded537313b4def57b6e7f7b2"
+      },
+      "related": "DOC-001.01",
+      "check": "Resolve each canonical path and verify owner, status and version in the index",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "HK-02": {
+      "source": {
+        "path": "REPOSITORY_KEY.md",
+        "sha256": "0a6bd3f4a1308ac4d770191093449cae0b4ef7f5d92d5fcdd2e3dc35ce0b72a0"
+      },
+      "related": "DOC-001.02",
+      "check": "Review before and after inventories, moves, replacement pointers and link results",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "HK-03": {
+      "source": {
+        "path": "REPOSITORY_KEY.md",
+        "sha256": "bc6220b4ad245028eaa46f60aff00397030122b2c8f23f920828f3b24c45f0e3"
+      },
+      "related": "MON-002.02",
+      "check": "Reproduce each script from a clean environment including a failing input",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "HK-04": {
+      "source": {
+        "path": "REPOSITORY_KEY.md",
+        "sha256": "2c94450f109749ca6ca04f704a1a63ac367c7044d21d0247bfed417270c66d66"
+      },
+      "related": "P0-004.03",
+      "check": "Require green links, imports, tests and secret scans on the exact proposed commit",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "HK-05": {
+      "source": {
+        "path": "REPOSITORY_KEY.md",
+        "sha256": "3b4b85902ad44a023bc5b7fd30becb39fd7fa0fdce69e803ad70a5f4413d0fe3"
+      },
+      "related": "MON-002.04",
+      "check": "Match onboarding, decisions, evidence, defects and release state to the change",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "HK-06": {
+      "source": {
+        "path": "REPOSITORY_KEY.md",
+        "sha256": "83284fd3b39c15dc0cf287e48fe3c2fee22b465310556e81bdceec74d8373920"
+      },
+      "related": "P0-004.02",
+      "check": "Check private access review and absence of credential material in navigation",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "CTRL-01": {
+      "source": {
+        "path": "DEVELOPMENT_CONTROL.md",
+        "sha256": "155283b4ab6a8cd7e12c8246bce1cb2a131cd9db2a32d9bf8846fa0757798764"
+      },
+      "related": "MON-001.01",
+      "check": "Verify a single entry point and reconcile the original register against EVL-014",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "CTRL-02": {
+      "source": {
+        "path": "DEVELOPMENT_CONTROL.md",
+        "sha256": "dfd03c86243341c0e2b30cb06b21a312b0cac435bf081e47148ab5d6904148fb"
+      },
+      "related": "MON-001.01",
+      "check": "Check task ID, linked scope, owner, priority, dependencies, evidence, state and next action",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "CTRL-03": {
+      "source": {
+        "path": "DEVELOPMENT_CONTROL.md",
+        "sha256": "b2dfbf0fbc4de97015ef9cef3a181068b34caba90531d942369d178dd01eeddc"
+      },
+      "related": "MON-002.01",
+      "check": "Compare session log, tracker, issues, handover and evidence on each PR",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "CTRL-04": {
+      "source": {
+        "path": "DEVELOPMENT_CONTROL.md",
+        "sha256": "72ffb93c95d2d0defd6d523d992397bb45c4d8fc3a322e0fdee2980f8b4418c1"
+      },
+      "related": "ASSUR-001.03",
+      "check": "Reject transitions without recorded evidence, independent review and explicit decision",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "CTRL-05": {
+      "source": {
+        "path": "DEVELOPMENT_CONTROL.md",
+        "sha256": "7555de112cd2ce1451c00a4a97acd110f009bb6305e44f5ce58cd0782caeb2a5"
+      },
+      "related": "MON-001.04",
+      "check": "Reproduce mandatory totals separately from authored work and proposed criteria",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "CTRL-06": {
+      "source": {
+        "path": "DEVELOPMENT_CONTROL.md",
+        "sha256": "02b9b2b5014b287f12837dd875d1df80a8f67d174b1ed6775437144d279e05ee"
+      },
+      "related": "MON-001.02",
+      "check": "Replay stale and failed sync, check statuses, blockers, references and permissions",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "EXT-G01": {
+      "source": {
+        "path": "RESOURCE_EVALUATION.md",
+        "sha256": "f5f28d40a734b2c99fdd82f406534a66772a597d4aa46e90f78a5110a4bf87a8"
+      },
+      "related": "P0-002.04",
+      "check": "Compare build, integrate, adapt, reference and reject alternatives",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "EXT-G02": {
+      "source": {
+        "path": "RESOURCE_EVALUATION.md",
+        "sha256": "50a90333271894c0c580f81444c30d41d9fb110cc724f1931d96685ebc555ad8"
+      },
+      "related": "P0-004.04",
+      "check": "Pin source, licence, transitive obligations, rights and intended use before copying",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "EXT-G03": {
+      "source": {
+        "path": "RESOURCE_EVALUATION.md",
+        "sha256": "f79c5df601198a37f06486aa183b6b2ff2b253e04590086f7cc0c47136b34f08"
+      },
+      "related": "P0-002.01",
+      "check": "Review fit, maintenance, access, safety, accuracy, mobile workload, cost and exit",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "EXT-G04": {
+      "source": {
+        "path": "RESOURCE_EVALUATION.md",
+        "sha256": "bff7e2b3b75ffccec2788806b9b350fa53e91a4d6ad27990a415124b0e535b46"
+      },
+      "related": "ASSUR-001.01",
+      "check": "Confirm rights before isolated spike and compare pinned independent fixtures",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "EXT-G05": {
+      "source": {
+        "path": "RESOURCE_EVALUATION.md",
+        "sha256": "4c6e72fb0b8a670303bfae731f6e3ce0f5f473bfd9cad76ed4995c6ac77f15c8"
+      },
+      "related": "P0-004.04",
+      "check": "Reconcile decision, notices, dependency inventory, SBOM, CI and replacement plan",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "EXT-G06": {
+      "source": {
+        "path": "RESOURCE_EVALUATION.md",
+        "sha256": "85d5a5513888fac836d046c6036a5fa8c9bedfb598b0b7ffff1da707210b1f3f"
+      },
+      "related": "P0-008.02",
+      "check": "Inspect weekly independent report and immediate critical escalation records",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R01": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "f571ef0d71b04b43f9d6389b0e803e8790c6c91f9809972d4e80e44f825f59f3"
+      },
+      "related": "P0-008.04",
+      "check": "Compare scope changes to approved slice and deferred backlog",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R02": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "8b47ed775371ca42feae6d501e034bedc561e7e01a8cef20a12353675c8788e0"
+      },
+      "related": "P0-005.01",
+      "check": "Compare analytical and independent reference errors against predeclared tolerances",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R03": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "f20c67d16d874a4e494d0746be675cf53dda5e4d41ca2e0e092660775d934597"
+      },
+      "related": "UI-001.03",
+      "check": "Review permissions and blind recognition evidence",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R04": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "cf2c7c2e421cf8e96b8998a54e3771c6dd1f625c90ed7740b561485509f1c4a5"
+      },
+      "related": "LXP-005.03",
+      "check": "Inspect prerequisite graph, measured workload and retention follow-up",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R05": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "20d56d0fc4ea259ec507fd1fd93fb0dc74656ebceec318c41451d43f22461ed6"
+      },
+      "related": "P0-007.04",
+      "check": "Compare representative device and offline results to agreed budgets",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R06": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "5369f1dd2ef4a374a856369ecdd486e40cf76f7b093f999a93727f856f1f2898"
+      },
+      "related": "ASSUR-001.02",
+      "check": "Verify reviewer competence, independence, conflicts and exact revision",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R07": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "1e20d264b0009959d250e5973c1f0dcc5b1b3c6f733ab82d299a418226cac7af"
+      },
+      "related": "P0-001.03",
+      "check": "Review actual milestone spend and escalate variance",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R08": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "c7b16e608a0f151ec78790efaa2f8a613b43ca4afda14e864c76d0e393810ede"
+      },
+      "related": "P0-004.03",
+      "check": "Exercise indexes, clean setup and CI failure fixtures",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R09": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "97a6e78d3698292f6e26b92786da978046d5e6d7b7658ded6ad64c3e7d467610"
+      },
+      "related": "ASSUR-001.04",
+      "check": "Compare AI claims with sources, independent tests and human review",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R10": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "0e85e4694445745c5227c628b7e7231ca1ffcd36e76038bc3fb04d195009d702"
+      },
+      "related": "ASM-009.02",
+      "check": "Demonstrate a critical safety failure blocks a high-scoring attempt",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R11": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "a3bc45cb0bc0e232ba9589abb307367f7f495fadebd8cf342e339b1f1cd467a9"
+      },
+      "related": "OPS-001.05",
+      "check": "Inspect institution discovery, consent and representative pilot feedback",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R12": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "c9dfece13e819d1d790de47aa9cc7a51e7b100df8861d40a29213caef3d74b8f"
+      },
+      "related": "P0-005.02",
+      "check": "Review tenant denial tests, permissions, licensing and privacy evidence",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R13": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "d1a0e8611a68dfa79732c64ff3c350ec19ad70cedc95597c9764371c3c9f087e"
+      },
+      "related": "P0-008.04",
+      "check": "Compare dated gates with working demonstrations and blocked dependencies",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    },
+    "R14": {
+      "source": {
+        "path": "RISK_REGISTER.md",
+        "sha256": "bdb216efcf23d6fb36d082c29ea9270a6239e5d4c87d73087d4359d99f13181f"
+      },
+      "related": "MON-002.03",
+      "check": "Have a second operator reproduce the handover from a clean clone",
+      "owner": null,
+      "evidence": [],
+      "review": "PENDING"
+    }
+  }
+}

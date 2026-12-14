@@ -43,3 +43,7 @@ Branch task-002-authority-traceability from PR #2 c1e96e4c21805daaa5b9940b5f95a9
 ### TASK-002 follow-up · 2026-12-14 UTC
 
 Founder ZIP subsequently attached. Supersedes the initial availability note. Verified size, SHA-256, CRC and all 242 Git pairs. [Report](SOURCE_PARITY.md) records 27 exact, 16 documented, 199 unresolved and zero missing. Updated scripts, evidence and active records. [Local checks](ENGINEERING_EVIDENCE.md) passed 23 tests. Real archive check intentionally exited 1 on differences. No mhizha SKILL.md matched the requested read-only search. Continue BL-001 skill work separately. Next decide import drift.
+
+## TASK-003 · 2026-12-14 UTC · Codex
+
+task-003-baseline-closure from b8d9277d1d000a0099fcc0d4ab5f9fb278bc4c5f. Restored catalogue and added Git attributes, closure and matrix checks, source and specification dispositions, proposed authority, security report, controlled startup configuration and future assignments. Updated navigation, controls, risk and session records. [Observed checks](ENGINEERING_EVIDENCE.md) include the historical exit 1, denied settings queries and isolated installation. No PR merges, original criterion changes or implementation of future assignments. Next obtain a [recorded decision](GATE_A.md).

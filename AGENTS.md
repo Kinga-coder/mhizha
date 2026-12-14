@@ -1,5 +1,7 @@
 # Agent instructions
 
+TASK-003 · Read [current precedence](AUTHORITY.md) and [decision report](GATE_A.md) before applying historical instructions. Use [the proposed matrix](REQUIREMENTS.json) alongside the original checklist. [Start v1.0](skills/mhizha-start/SKILL.md) is new operational guidance. Preserve full mobile functionality, DC then PV with prerequisites and AC retained. Gate A remains open.
+
 Read EVL-001, EVL-003, EVL-014, EVL-034–036, HANDOVER and NEXT_ACTIONS before work. Use scoped issue and criterion IDs. Do not invent tests or approvals. Keep code modular; document assumptions. Run actual tests and record outputs; update log, handover, issues and acceptance evidence each session. No credentials in records. Do not mark merged work accepted without evidence and reviewer.
 
 

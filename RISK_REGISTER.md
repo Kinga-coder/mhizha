@@ -1,4 +1,6 @@
 # Mhizha risk register — v0.29
+
+TASK-003 · [Control links](REQUIREMENTS.json) cover R01–14 and EXT-G01–06. Archive matching is verified under the proposed disposition. Original skill unavailable. New controlled configuration pending runtime check. Resolve R06/R12 reviewer capacity and access before relying on branch controls. Residual exposure unknown. Keep weekly independent review and immediate escalation of critical issues.
 Initial qualitative ratings; residual exposure and control effectiveness unverified. Owners to be assigned. Independent review is scheduled weekly. Escalate critical issues immediately without waiting for the next review. Execution unverified. No automated release approval or main writes.
 
 | ID | Risk | Initial priority | Control and evidence target | Residual | Owner |

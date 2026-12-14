@@ -56,7 +56,7 @@ class IntegrityTests(unittest.TestCase):
         self.mutate(documents, "ROADMAP.md", "In progress", "Accepted", "unsupported")
 
     def test_module(self):
-        self.mutate(inventory, "CURRICULUM_REGISTER.csv", ",MAT-01,", ",MAT-02,", "unique")
+        self.mutate(inventory, "CURRICULUM_REGISTER.csv", "MAT-01,", "MAT-02,", "unique")
 
     def test_stale_spec(self):
         self.mutate(inventory, TRACKER, "Master", "Edited", "stale audit")

@@ -7,6 +7,7 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 from authority import authority
+from closure import imports, matrix
 
 ROOT = Path(__file__).resolve().parents[1]
 TRACKER = "EVL-014_Implementation_Tracker.md"
@@ -15,7 +16,8 @@ DEVELOPMENT_LOG HANDOVER KNOWN_ISSUES NEXT_ACTIONS PROJECT_STATUS ENGINEERING_EV
 REPOSITORY_KEY ROADMAP SPRINT_001 RISK_REGISTER PRACTICAL_ENGINEERING_CHARTER
 PRACTICAL_CURRICULUM ENGINEERING_LITERACY_MOBILE TOOLS_WORKMANSHIP_SAFETY
 REAL_WORLD_FIDELITY CURRICULUM_BALANCE LICENSING_POLICY RESOURCE_EVALUATION
-EXTERNAL_RESOURCES_REGISTER DEPENDENCY_REGISTER THIRD_PARTY_NOTICES""".split()
+EXTERNAL_RESOURCES_REGISTER DEPENDENCY_REGISTER THIRD_PARTY_NOTICES GATE_A AUTHORITY
+SOURCE_CLOSURE SECURITY_READINESS ASSIGNMENTS skills/README skills/mhizha-start/SKILL""".split()
 
 
 def require(condition, message):
@@ -111,12 +113,8 @@ def register(root):
 
 def inventory(root):
     with (root / "CURRICULUM_REGISTER.csv").open(newline="") as stream:
-        if stream.readline().startswith("<PARSED TEXT FOR SHEET:"):
-            require(stream.readline().strip() == "TAB NAME: CURRICULUM_REGISTER.csv>",
-                    "invalid curriculum export header")
-        else:
-            stream.seek(0)
         modules = list(csv.DictReader(stream, strict=True))
+    require(modules and list(modules[0])[0] == "id", "expected clean CSV starting with id")
     ids = {row["id"] for row in modules}
     require(len(ids) == len(modules) == 191, "expected 191 unique modules")
     for row in modules:
@@ -166,6 +164,10 @@ def amendments(root):
 
 
 def documents(root):
+    skill = root / "skills/mhizha-start/SKILL.md"
+    require(hashlib.sha256(skill.read_bytes()).hexdigest() ==
+            "b8b0e38ec46faba939d97abf0bdcf4bf064d55c9c6677e10886f8e101a41382c",
+            "mhizha-start v1.0 changed without version review")
     amendments(root)
     for name in REQUIRED:
         require((root / (name + ".md")).read_text().strip(), f"empty {name}")
@@ -202,7 +204,7 @@ def documents(root):
 
 def verify(root):
     errors = []
-    for check in (register, inventory, documents, authority):
+    for check in (register, inventory, documents, authority, imports, matrix):
         try:
             print("PASS", check(root))
         except (ValueError, OSError, KeyError, csv.Error, TypeError) as error:

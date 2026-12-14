@@ -1,3 +1,11 @@
+# Project Status · TASK-003 · 2026-12-14 UTC
+
+Manual S01 snapshot · base PR #3 b8d9277. [Gate A decision pending](GATE_A.md). 199 import differences accounted for, 191 original records restored, 36 specification dispositions, 55 amendment mappings and 32 control links proposed. The 295 original criteria remain unchanged with zero accepted. No implementation of TASK-004–006. Live event synchronisation remains unavailable.
+
+## Historical material through TASK-002
+
+Earlier decision states are retained for provenance. The TASK-003 section above describes the current proposal.
+
 # Project Status · TASK-002 · 2026-12-14 UTC
 
 Manual S01 snapshot against PR #2 c1e96e4. [Gate A blocked](GATE_A.md). All 36 drafts have documentary findings. The 55 amendments have 42 candidate links at requirement level and 13 open mapping decisions. No new acceptance, live synchronization or stage change. [Archive comparison](SOURCE_PARITY.md) covers 242 files, with 199 unresolved changes.
