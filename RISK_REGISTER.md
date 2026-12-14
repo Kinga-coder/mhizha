@@ -1,5 +1,5 @@
 # Mhizha risk register — v0.29
-Initial qualitative ratings; residual exposure and control effectiveness unverified. Owners to be assigned. Daily review scheduled approximately 08:00 CAT; first run pending. No automated release approval or main writes.
+Initial qualitative ratings; residual exposure and control effectiveness unverified. Owners to be assigned. Independent review is scheduled weekly. Escalate critical issues immediately without waiting for the next review. Execution unverified. No automated release approval or main writes.
 
 | ID | Risk | Initial priority | Control and evidence target | Residual | Owner |
 |---|---|---|---|---|---|
@@ -18,4 +18,4 @@ Initial qualitative ratings; residual exposure and control effectiveness unverif
 | R13 | Planning stagnation | High | Time-bound gates and working demonstrations | Unknown | Unassigned |
 | R14 | Key-person dependency | High | Handover and reproducible environments | Unknown | Unassigned |
 
-Daily review: compare commits, PRs, issues, tests, tracker, evidence and prior report. Record changes, control evidence, residual rating/trend, mitigation, owner, due date, blockers and next three actions. Critical unresolved safety/security/engineering failures block dependent releases. Escalate scope and cost deviations for founder decision. No evidence means unverified. AI review does not replace independent qualified review. Link each corrective task to existing tracker IDs after reconciliation. No measured budget or acceptance claimed.
+Weekly independent review: compare commits, PRs, issues, tests, tracker, evidence and prior report. Record changes, control evidence, residual rating/trend, mitigation, owner, due date, blockers and next three actions. Critical unresolved safety/security/engineering failures block dependent releases. Escalate scope and cost deviations for founder decision. No evidence means unverified. AI review does not replace independent qualified review. Link each corrective task to existing tracker IDs after reconciliation. No measured budget or acceptance claimed.

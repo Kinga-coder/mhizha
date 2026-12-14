@@ -998,3 +998,1073 @@
     {
       "id": "ASM-001.01",
       "requirement": "Versioned question rubric attempt and submission schemas.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-001.02",
+      "requirement": "Immutable model and solver references.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-001.03",
+      "requirement": "Practice versus formal policy contract.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-002.01",
+      "requirement": "Objective taxonomy and prerequisite mapping.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-002.02",
+      "requirement": "Evidence-based competency rules.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-002.03",
+      "requirement": "Reviewer approval of safety thresholds.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-003.01",
+      "requirement": "Private bank and answer-key threat model.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-003.02",
+      "requirement": "Server timing and submission recovery policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-003.03",
+      "requirement": "AI/tool permission and accommodation policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-003.04",
+      "requirement": "Moderation and appeals policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-004.01",
+      "requirement": "Personal practice prototype.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-004.02",
+      "requirement": "Lecturer authoring and cohort prototype.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-004.03",
+      "requirement": "Accessible exam and grading prototype.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-005.01",
+      "requirement": "Tenant-scoped versioned questions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-005.02",
+      "requirement": "Review and publish workflow.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-005.03",
+      "requirement": "Hidden answer isolation tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-006.01",
+      "requirement": "Topic difficulty duration and format selection.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-006.02",
+      "requirement": "Practice attempts and feedback.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-006.03",
+      "requirement": "Gap recommendations and retake history.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-007.01",
+      "requirement": "Units and absolute/relative tolerance tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-007.02",
+      "requirement": "Equivalent symbolic answers.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-007.03",
+      "requirement": "Partial credit and unsupported answer review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-008.01",
+      "requirement": "Evaluate submitted topology and solver behaviour.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-008.02",
+      "requirement": "Accept alternative valid designs.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-008.03",
+      "requirement": "Detect unsafe or incorrect solutions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-008.04",
+      "requirement": "Pin model versions and preserve evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-009.01",
+      "requirement": "Versioned rubric and partial marks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-009.02",
+      "requirement": "Mandatory safety gates and no double counting.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-009.03",
+      "requirement": "Manual review for unsupported results.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-009.04",
+      "requirement": "Deterministic score regression tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-010.01",
+      "requirement": "Private authoring and moderator publish.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-010.02",
+      "requirement": "Schedule attempts tools and marks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-010.03",
+      "requirement": "Version locking and reusable banks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-011.01",
+      "requirement": "Server timing and enrolment authorisation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-011.02",
+      "requirement": "Accommodation and interruption recovery.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-011.03",
+      "requirement": "Immutable idempotent submission.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-011.04",
+      "requirement": "Hidden tests and AI bypass negative tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-011.05",
+      "requirement": "Independent exam integrity review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-012.01",
+      "requirement": "Seeded reproducible parameter and fault variants.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-012.02",
+      "requirement": "Solvability and comparable difficulty review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-012.03",
+      "requirement": "Reject invalid variants.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-013.01",
+      "requirement": "Faculty department course and cohort scopes.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-013.02",
+      "requirement": "Enrolment and lecturer permissions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-013.03",
+      "requirement": "Cross-cohort grade access tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-014.01",
+      "requirement": "Grade revision audit and reasoned overrides.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-014.02",
+      "requirement": "Independent moderation and release.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-014.03",
+      "requirement": "Appeal resolution preserving original evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-015.01",
+      "requirement": "Objective-level individual reports.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-015.02",
+      "requirement": "Scoped cohort aggregates and privacy controls.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-015.03",
+      "requirement": "Reviewed recommendations.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-016.01",
+      "requirement": "Deterministic I/O and timing test sequences.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-016.02",
+      "requirement": "Equivalent programme acceptance.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-016.03",
+      "requirement": "Fault and safety rubric review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-017.01",
+      "requirement": "Versioned competency transcript.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-017.02",
+      "requirement": "Minimal verification and revocation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-017.03",
+      "requirement": "Issuer scope and accreditation wording review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-018.01",
+      "requirement": "LTI tenant mapping and scoped launch.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-018.02",
+      "requirement": "Grade passback and replay protection.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASM-018.03",
+      "requirement": "QTI supported subset and interoperability tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-001.01",
+      "requirement": "Approve learning objectives and activity contract with instructional reviewer.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-001.02",
+      "requirement": "Prototype direct topic entry, refresher, guided and free modes.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-001.03",
+      "requirement": "Test accessible novice and professional journeys.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-001.04",
+      "requirement": "Approve learner evidence and pilot measurement protocol.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-002.01",
+      "requirement": "Versioned activity completion and separate competency evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-002.02",
+      "requirement": "Resume and cross-device sync without duplicate progress.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-002.03",
+      "requirement": "Optional goals and spaced revision with opt-out.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-002.04",
+      "requirement": "Tenant-scoped progress access and deletion tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-003.01",
+      "requirement": "Reviewed explanations at three depths and contextual prerequisites.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-003.02",
+      "requirement": "Prediction, experiment, calculation and explanation linked to validated results.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-003.03",
+      "requirement": "Graduated hints and misconception-specific feedback.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-003.04",
+      "requirement": "Accessible alternatives and independent practice.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-004.01",
+      "requirement": "Per-module learning acceptance records with evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-004.02",
+      "requirement": "Representative learner usability and accessibility sessions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-004.03",
+      "requirement": "Baseline, post-test and transfer assessment with limitations.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-004.04",
+      "requirement": "Founder feedback and independent instructional review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-004.05",
+      "requirement": "Resolve blocking learning defects before general release.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-005.01",
+      "requirement": "Versioned content review and retirement workflow.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-005.02",
+      "requirement": "Privacy-preserving cohort analytics with role restrictions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-005.03",
+      "requirement": "Retention follow-up and improvement backlog.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "LXP-005.04",
+      "requirement": "Regression reopens affected learning acceptance.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-001.01",
+      "requirement": "Versioned manifest and shared solver contract.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-001.02",
+      "requirement": "Accessible controls and output alternatives.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-001.03",
+      "requirement": "Lab handoff preserves model and parameters.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-001.04",
+      "requirement": "Cancellation, error and offline behaviour tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-002.01",
+      "requirement": "Authoring and per-explainer evidence template.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-002.02",
+      "requirement": "Reference model and parameter bounds verified.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-002.03",
+      "requirement": "Learner and accessibility review recorded.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "IEE-002.04",
+      "requirement": "Regression and content versioning tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-001.01",
+      "requirement": "Approve palette and typography with contrast evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-001.02",
+      "requirement": "Central semantic tokens for both themes.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-001.03",
+      "requirement": "Prototype representative learning and lab screens.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-001.04",
+      "requirement": "Document chart, phase and status conventions.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-002.01",
+      "requirement": "Keyboard and screen reader component tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-002.02",
+      "requirement": "Theme and responsive visual regression.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-002.03",
+      "requirement": "Focus and contrast checks.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DES-002.04",
+      "requirement": "Reusable explainer and assessment patterns.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-001.01",
+      "requirement": "Approve pricing hypotheses and free pilot policy.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-001.02",
+      "requirement": "Versioned grant and capability contracts.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-001.03",
+      "requirement": "Cost and regional payment feasibility review.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-001.04",
+      "requirement": "Security and entitlement separation reviewed.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-002.01",
+      "requirement": "Pilot grants and seat lifecycle tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-002.02",
+      "requirement": "Quota and tenant isolation tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-002.03",
+      "requirement": "Payment adapter idempotency and reconciliation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-002.04",
+      "requirement": "Downgrade, export and refund tests.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "COM-002.05",
+      "requirement": "Founder and legal approval before payment activation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DOC-001.01",
+      "requirement": "All 36 drafts registered with owners and reviewers assigned.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DOC-001.02",
+      "requirement": "Cross-document requirements and conflicts reviewed.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DOC-001.03",
+      "requirement": "Phase 0 contracts approved; later drafts have explicit maturation gates.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "DOC-001.04",
+      "requirement": "Approval evidence and baseline tag recorded.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-002.01",
+      "requirement": "Typed custom model interface and versioned manifest.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-002.02",
+      "requirement": "Isolated execution with resource and network controls.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-002.03",
+      "requirement": "Analytical/reference benchmark and convergence evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-002.04",
+      "requirement": "Unsupported methods and errors explicitly reported.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-002.05",
+      "requirement": "Research export pins code, data and environment.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-003.01",
+      "requirement": "Data import and provenance with units.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-003.02",
+      "requirement": "Calibration and held-out validation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-003.03",
+      "requirement": "Sweeps, sensitivity, Monte Carlo and optimisation verified.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-003.04",
+      "requirement": "Uncertainty and convergence diagnostics.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-003.05",
+      "requirement": "Independent replay of reproducibility bundle.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-004.01",
+      "requirement": "Independent researcher completes original investigation.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-004.02",
+      "requirement": "Publication-quality figures and raw data export.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-004.03",
+      "requirement": "Compute cost and quota model validated.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "RES-004.04",
+      "requirement": "Paid tier capability gate and founder approval.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-008.01",
+      "requirement": "Assign accountable team and independent reviewers.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-008.02",
+      "requirement": "Approve budget, pilot scope and weekly cadence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-008.03",
+      "requirement": "Define first circuit learning slice and evidence matrix.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "P0-008.04",
+      "requirement": "Approve dependency-ordered sprint backlog.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASSUR-001.01",
+      "requirement": "Passport schema and independent reference fixtures approved.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASSUR-001.02",
+      "requirement": "Reviewer procurement and conflict policy recorded.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASSUR-001.03",
+      "requirement": "Release gates prevent unsupported validation claims.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "ASSUR-001.04",
+      "requirement": "Regression evidence links exact model and SHA.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-001.01",
+      "requirement": "All domain modules inventoried with stable IDs.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-001.02",
+      "requirement": "Module-specific objectives and activity plans reviewed.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-001.03",
+      "requirement": "Content dependencies and priorities linked.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-001.04",
+      "requirement": "Authoring and review status tracked independently.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-002.01",
+      "requirement": "Lessons authored with sources and worked examples.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-002.02",
+      "requirement": "Model and assessment evidence linked.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-002.03",
+      "requirement": "Accessible learning and pilot review recorded.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-002.04",
+      "requirement": "Content revision invalidation tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "STD-001-A",
+      "requirement": "Every applicable module records verified standard edition, jurisdiction, scope and authorised source.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "STD-001-B",
+      "requirement": "Standards exercises include evidence, criterion, result and indeterminate handling.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "STD-001-C",
+      "requirement": "Standards rules versioned separately from physical models; no unlicensed tables.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "STD-001-D",
+      "requirement": "Assessment tests standards selection and application, not memorisation alone.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-EXP-A",
+      "requirement": "Every module expanded beyond starter draft with specific lesson content and independently checked answer keys.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "CUR-EXP-B",
+      "requirement": "Every applicable fixture implemented, accessible and learner tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-001.01",
+      "requirement": "Feature and issue schema with acceptance evidence.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-001.02",
+      "requirement": "Event-driven reporting and stale-state handling tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-001.03",
+      "requirement": "Reconciliation and permissions tested.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-001.04",
+      "requirement": "Progress totals independently reproduced.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-002.01",
+      "requirement": "Session log and handover required by PR workflow.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-002.02",
+      "requirement": "Clean checkout and test instructions verified.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-002.03",
+      "requirement": "Incoming developer reproduces task without author assistance.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    },
+    {
+      "id": "MON-002.04",
+      "requirement": "Release and known issue records reconciled.",
+      "status": "Not started",
+      "evidence": [],
+      "reviewer": null
+    }
+  ]
+}

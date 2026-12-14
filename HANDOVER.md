@@ -1,3 +1,11 @@
+# Handover · TASK-001 · 2026-12-14 UTC
+
+Codex on Linux, Python 3.12.14, branch task-001-baseline-integrity from main fc393bc. See [commands](scripts/README.md), [results](ENGINEERING_EVIDENCE.md), [blockers](KNOWN_ISSUES.md) and [next three actions](NEXT_ACTIONS.md). No build or production dependency. Review branch changes before use. PR #1 remains separate. No acceptance or merge.
+
+Manual snapshot at fc393bc plus Task 001 changes. Live sync unavailable. Earlier entries below are historical and may be stale.
+
+---
+
 # Handover
 
 Current state: documentation only; repository, branch, SHA, environment and build commands not established. Read EVL-001/003/014/034–036 and START_PLAN. First task: establish repository and reporting contracts, then DC benchmark. Missing team/reviewers and budget approval. Do not assume code exists.

@@ -32,3 +32,6 @@ Expanded DRV-01–08, REN-01–08, PWR-01–10, PRT-01–08; updated curriculum 
 
 ## v0.17 — 12 December 2026
 All 191 modules now have expanded initial teaching drafts (27 added: TWN 8, RES 10, MEC 9). 36 specification drafts, 74 packages, 295 criteria; no acceptance claimed. Next: repository setup, Phase 0 contracts and UI prototype, first DC vertical slice, independent benchmark harness, standards and learning review. No live monitoring or software implementation yet.
+## 2026-12-14 UTC · TASK-001 · Codex
+
+Branch task-001-baseline-integrity from fc393bcd89a9d78161583032fc6293067034e83e. Checked main, history and PR #1 (51ef2f6, experiment only). No archive or Start Skill located. Restored FEATURE_REGISTER from EVL-014, refreshed SPEC_AUDIT, added scripts and read-only workflow, updated navigation, session records and weekly risk controls. See [local results and initial failures](ENGINEERING_EVIDENCE.md) and [authority](BASELINE_CONTROL.md). No ADR, product, engine, curriculum or stage change. Draft review pending. Next obtain source and resolve BL-001/002.

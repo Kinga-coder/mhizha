@@ -7,9 +7,9 @@ CTRL-05: Report progress by accepted criteria and stage gates, separately from a
 CTRL-06: CI should validate task IDs, links, status transitions and evidence references. Regular monitoring should report stale tasks, failed checks and blockers; do not claim monitoring or CI exists until configured. GitHub issues/PRs link to canonical IDs. No secrets.
 Current state: documentation only; source parity, formal mapping, audits, privacy, CI and independent review pending. No software acceptance.
 
-## v0.29 — Daily risk oversight
-See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily review protocol. Daily automated review configured; first run pending. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
+## v0.29 — Risk oversight (cadence updated 2026-12-14)
+See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and weekly independent review protocol. Escalate critical issues immediately. Execution unverified. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
 
 
 ## v0.30 — External resource workstream
-Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Daily review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
+Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Weekly independent review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.

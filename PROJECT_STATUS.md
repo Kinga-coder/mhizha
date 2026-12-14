@@ -1,3 +1,11 @@
+# Project Status · TASK-001 · 2026-12-14 UTC
+
+S01 in progress. Gate A blocked by source parity, amendment mapping and approval. EVL-014 v0.11 governs the 74-package checklist. [Verification record](ENGINEERING_EVIDENCE.md) distinguishes structural checks from acceptance. No stage accepted. Workflow configured on the task branch, hosted execution unconfirmed. Weekly independent risk reviews with immediate critical escalation.
+
+Manual snapshot at fc393bc plus Task 001 changes. Live sync unavailable. Earlier entries below are historical and may be stale.
+
+---
+
 # Project status — initial static snapshot
 
 36 specification drafts; 74 packages; 289 criteria; 0 accepted. 191 curriculum module outlines; 1 sample lesson draft; no reviewed lessons or verified models. No repository automation configured. Source: v0.9 documents, not live GitHub.
@@ -78,12 +86,12 @@ Start with [REPOSITORY_KEY.md](REPOSITORY_KEY.md). HK-01–06 are mandatory hous
 Apply [DEVELOPMENT_CONTROL.md](DEVELOPMENT_CONTROL.md) CTRL-01–06 and [ROADMAP.md](ROADMAP.md). Update affected tracker, to-do, evidence and handover every work session; gate transitions require recorded verification and approval. Next: source integrity, specification reconciliation, curriculum audit/reference review. No stage accepted; CI and monitoring pending.
 
 
-## v0.29 — Daily risk oversight
-See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and daily review protocol. Daily automated review configured; first run pending. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
+## v0.29 — Risk oversight (cadence updated 2026-12-14)
+See [RISK_REGISTER.md](RISK_REGISTER.md) for R01–R14, controls and weekly independent review protocol. Escalate critical issues immediately. Execution unverified. Residual risks unverified; assign owners and map mitigations into tracker. No release approval or implementation claimed.
 
 
 ## v0.30 — External resource workstream
-Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Daily review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
+Apply [LICENSING_POLICY.md](LICENSING_POLICY.md), [RESOURCE_EVALUATION.md](RESOURCE_EVALUATION.md) EXT-G01–06 and [EXTERNAL_RESOURCES_REGISTER.md](EXTERNAL_RESOURCES_REGISTER.md). Maintain [DEPENDENCY_REGISTER.md](DEPENDENCY_REGISTER.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). First evaluate DC assets/benchmark and PV models; no adoption before rights, engineering and architecture gates. Weekly independent review includes external dependency risks. Existing roadmap unchanged; no imported code or approved dependencies.
 
 
 ## v0.31 — Preliminary licence screening
